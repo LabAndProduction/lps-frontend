@@ -1,0 +1,39 @@
+{
+  "author": "lab-production-solutions",
+  "bodyFormat": "html",
+  "category": "probopodgotovka",
+  "coverImage": "/seoagent-blog/metod-keldalya-opredelenie-belka/d2edb51ae4e41d3b.webp",
+  "defaultLocale": "ru",
+  "features": [
+    "local-assets"
+  ],
+  "focusKeyword": "метод кьельдаля",
+  "focusKeywords": [
+    "метод кьельдаля",
+    "определение белка по кьельдалю",
+    "коэффициент пересчёта азота на белок",
+    "минерализация по кьельдалю",
+    "колба кьельдаля",
+    "отгонка аммиака",
+    "расчёт массовой доли белка"
+  ],
+  "locales": {
+    "en": {
+      "body": "body.en.html",
+      "excerpt": "Kjeldahl method – digestion, ammonia distillation, and titration: formula w(N) = (V – V₀)·c·1.4007/m, factor 6.25, and protein calculation examples.",
+      "metaTitle": "Kjeldahl Method – Protein Determination and Nitrogen Calculation",
+      "title": "Kjeldahl Method – How to Determine Protein from Nitrogen and Calculate Results"
+    },
+    "ru": {
+      "body": "body.ru.html",
+      "excerpt": "Метод Кьельдаля - минерализация, отгонка аммиака и титрование: формула w(N) = (V - V₀)·c·1,4007/m, коэффициент 6,25 и примеры расчёта белка.",
+      "metaTitle": "Метод Кьельдаля - Определение белка и расчёт по азоту",
+      "title": "Метод Кьельдаля - Как определить белок через азот и рассчитать результат"
+    }
+  },
+  "modifiedAt": "2026-11-29T13:55:08.120Z",
+  "publishedAt": "2026-11-29T13:55:08.120Z",
+  "schema": "seoagent.blog/v1",
+  "slug": "metod-keldalya-opredelenie-belka",
+  "status": "published"
+}

@@ -1,0 +1,17 @@
+{
+  "assets": [
+    "public/seoagent-blog/metod-keldalya-opredelenie-belka/d2edb51ae4e41d3b.webp"
+  ],
+  "contentHash": "sha256:a276cbb070f602e7656e65c8b248c3366ea0ab948c706d15aeff18360fdaf0ff",
+  "deliveredRef": "metod-keldalya-opredelenie-belka",
+  "firstDeliveredAt": "2026-11-29T13:55:08.120Z",
+  "generatedAt": "2026-11-29T13:55:08.120Z",
+  "id": "7c37d3db-7629-4fdc-aee7-fb7f68ea8380",
+  "modifiedAt": "2026-11-29T13:55:08.120Z",
+  "planId": "66e0a90b-6d9f-4bfc-bcc5-eb201484e40b",
+  "revisionCount": 0,
+  "schema": "seoagent.blog/v1",
+  "serializer": "blogfs@1.0.0",
+  "source": "manual",
+  "textHash": "sha256:a89a0dcd9d05457a6568833ec18ae78353881a9286d79db846acd786d0c53173"
+}
