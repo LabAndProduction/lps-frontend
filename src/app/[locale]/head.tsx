@@ -12,8 +12,8 @@ export default async function HeadWrapper() {
             <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
             <meta name="apple-mobile-web-app-title" content="LPS" />
             <link rel="manifest" href="/site.webmanifest" />
-            {!!settings.jivochat_code && (
-                <Script src={`//code.jivo.ru/widget/${settings.jivochat_code}`} async></Script>
+            {!!settings?.jivochat_code && (
+                <Script src={`//code.jivo.ru/widget/${settings!.jivochat_code}`} async></Script>
             )}
         </head>
     );
