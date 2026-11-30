@@ -117,7 +117,14 @@ export function CalcGrid({ locale, items = CALCULATORS }: { locale: string; item
                             </span>
                             <span className="text-lg font-semibold leading-130">{t.name}</span>
                             <span className="text-sm leading-150 text-secondary2">{t.short}</span>
-                            <span className="mt-auto pt-2 text-sm font-semibold text-main">{locale === "en" ? "Open calculator" : "Открыть калькулятор"} →</span>
+                            <span className="mt-auto pt-2">
+                                <span className="inline-flex h-11 items-center gap-2 rounded-main bg-main px-4 text-sm font-medium text-white transition-300 group-hover:bg-main-dark">
+                                    {locale === "en" ? "Open calculator" : "Открыть калькулятор"}
+                                    <svg aria-hidden="true" viewBox="0 0 16 16" className="size-3.5">
+                                        <path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+                                    </svg>
+                                </span>
+                            </span>
                         </Link>
                     </li>
                 );
