@@ -78,7 +78,7 @@ export function NumberField({
                         aria-label={`${label}: unit`}
                         value={unit}
                         onChange={(e) => onUnit(e.target.value)}
-                        className="!w-auto shrink-0 !bg-white !border-gray4 !pr-8 cursor-pointer">
+                        className="calc-select !w-auto shrink-0 !bg-white !border-gray4 cursor-pointer">
                         {units.map((u) => (
                             <option key={u.key} value={u.key}>
                                 {u.label}
