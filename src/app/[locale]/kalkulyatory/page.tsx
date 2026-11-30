@@ -13,17 +13,17 @@ const META = {
     ru: {
         title: "Лабораторные калькуляторы онлайн - Расчёт растворов",
         description:
-            "Бесплатные лабораторные калькуляторы LPS: молярность и навеска для раствора, концентрации и другие расчёты для химической и аналитической лаборатории.",
+            "Лабораторные калькуляторы онлайн: молярность, разбавление, массовая доля, перевод концентраций, об/мин в g для центрифуги и минимальная навеска весов.",
         h1: "Лабораторные калькуляторы",
-        lead: "Расчёты, которые лаборант делает каждый день: навеска для раствора, концентрации, разбавление. Каждый калькулятор показывает формулу и подставленные числа, чтобы результат можно было проверить.",
+        lead: "Расчёты, которые лаборант делает каждый день: навеска для раствора, разбавление, массовая доля и перевод концентраций, режим центрифуги, минимальная навеска весов. Каждый калькулятор показывает формулу и подставленные числа, чтобы результат можно было проверить.",
         home: "Главная",
     },
     en: {
         title: "Online Lab Calculators - Solutions and Concentrations",
         description:
-            "Free LPS lab calculators: molarity and the mass to weigh for a solution, concentrations and other everyday calculations for chemical and analytical laboratories.",
+            "Online lab calculators: molarity, dilution, mass fraction, concentration unit conversion, centrifuge RPM to g and the minimum weight of a balance.",
         h1: "Lab calculators",
-        lead: "The calculations a lab technician does every day: the mass to weigh for a solution, concentrations, dilution. Every calculator shows the formula and the numbers it used, so the result can be checked.",
+        lead: "The calculations a lab technician does every day: the mass to weigh for a solution, dilution, mass fraction and concentration units, centrifuge settings, the minimum weight of a balance. Every calculator shows the formula and the numbers it used, so the result can be checked.",
         home: "Home",
     },
 };

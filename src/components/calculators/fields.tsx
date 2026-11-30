@@ -104,7 +104,7 @@ export function ModeTabs<T extends string>({
     label: string;
 }) {
     return (
-        <div role="radiogroup" aria-label={label} className="grid gap-2 sm:grid-cols-3">
+        <div role="radiogroup" aria-label={label} className={classNames("grid gap-2", modes.length === 2 ? "sm:grid-cols-2" : "sm:grid-cols-3")}>
             {modes.map((m) => (
                 <button
                     key={m.key}
