@@ -9,6 +9,7 @@ import RatingCard from "@/components/reviews/RatingCard";
 import { phoneFormatter } from "@/utils/phoneFormatter";
 import { getLocaleTs } from "@/utils/getLocaleTs";
 import { BLOG_PATH, blogLabel } from "@/lib/blogLink";
+import { CALC_HUB_PATH, calcHubLabel } from "@/lib/calculators";
 
 export default async function FooterTop() {
     const menu5 = await getMenu({ menuId: 5 });
@@ -39,7 +40,7 @@ export default async function FooterTop() {
 
                 {/* <div className="grid grid-cols-5 gap-4"> */}
                 <div className="flex sm:flex-row flex-col items-start flex-wrap justify-between gap-x-12 gap-y-6 w-full">
-                    <FooterMenu menu={menu3} extraLinks={[{ href: BLOG_PATH, title: blogLabel(locale) }]} />
+                    <FooterMenu menu={menu3} extraLinks={[{ href: BLOG_PATH, title: blogLabel(locale) }, { href: CALC_HUB_PATH, title: calcHubLabel(locale) }]} />
                     <FooterMenu menu={menu4} />
                     <FooterMenu menu={menu5} />
                     <div className="footer-menu w-full sm:w-[17.5rem]">

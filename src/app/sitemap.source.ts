@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { CALCULATORS, CALC_HUB_PATH, calcPath } from "@/lib/calculators";
 import { routing } from "@/i18n/routing";
 import { ILocalization } from "@/types/api/api.types";
 import { absoluteUrl, entityPaths, LocalePaths, productLanguages, samePaths, siteImage } from "@/lib/seo";
@@ -81,6 +82,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     return [
         ...entry(samePaths("/"), 1),
         ...["/about", "/contacts", "/brands", "/news"].flatMap((path) => entry(samePaths(path), 0.5)),
+        // lab calculators (src/lib/calculators.ts)
+        ...entry(samePaths(CALC_HUB_PATH), 0.6),
+        ...CALCULATORS.flatMap((c) => entry(samePaths(calcPath(c.slug)), 0.7)),
         ...categories.flatMap((c) => entry(entityPaths("/categories", c.id, c.localization), 0.9)),
         ...products.flatMap((p) => entry(entityPaths("/product", p.id, p.localization), 0.8, productLanguages, productImages(p))),
         ...brands.flatMap((b) => entry(entityPaths("/brands", b.id, b.localization), 0.6)),

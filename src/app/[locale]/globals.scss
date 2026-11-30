@@ -870,3 +870,85 @@ body .sa-blog-wrap {
 :is(.sa-blog-wrap, .sa-article-wrap) .sa-blog-card:hover :is(h2, h3) { color: var(--color-main); }
 :is(.sa-blog-wrap, .sa-article-wrap) .sa-blog-card p { font-size: 0.875rem; color: var(--color-secondary); }
 :is(.sa-blog-wrap, .sa-article-wrap) .sa-card-cat { color: var(--color-main); }
+
+// Article under a lab calculator (/kalkulyatory/...): headings, lists, tables, formulas.
+.calc-text {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    line-height: 160%;
+    h2 {
+        font-weight: 700;
+        font-size: 1.5rem;
+        line-height: 120%;
+        margin-top: 1rem;
+        @media (max-width: 639px) {
+            font-size: 1.25rem;
+        }
+    }
+    h3 {
+        font-weight: 600;
+        font-size: 1.125rem;
+        line-height: 130%;
+        margin-top: 0.5rem;
+        margin-bottom: 0.375rem;
+    }
+    p,
+    li {
+        color: var(--color-secondary2);
+    }
+    ul,
+    ol {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+        padding-left: 1.25rem;
+    }
+    ul {
+        list-style: disc;
+    }
+    ol {
+        list-style: decimal;
+    }
+    a {
+        color: var(--color-main);
+        text-decoration: underline;
+        text-underline-offset: 0.15em;
+    }
+    strong {
+        color: var(--color-primary);
+    }
+    .formula {
+        background-color: var(--color-white);
+        border-left: 0.25rem solid var(--color-main);
+        border-radius: var(--radius-main);
+        padding: 0.875rem 1.125rem;
+        font-weight: 600;
+        color: var(--color-primary);
+        overflow-x: auto;
+    }
+    .table-wrap {
+        overflow-x: auto;
+        border-radius: var(--radius-main);
+        background-color: var(--color-white);
+    }
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 0.9375rem;
+        th,
+        td {
+            text-align: left;
+            padding: 0.625rem 0.875rem;
+            border-bottom: 0.0625rem solid var(--color-gray4);
+            vertical-align: top;
+        }
+        th {
+            font-weight: 600;
+            background-color: var(--color-main-5);
+        }
+        td {
+            color: var(--color-secondary2);
+        }
+    }
+}
