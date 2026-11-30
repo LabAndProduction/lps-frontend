@@ -1,5 +1,6 @@
 import { Link } from "@/i18n/routing";
 import PageHeader from "@/components/ui/PageHeader";
+import CalcCarousel from "./CalcCarousel";
 import { JsonLd, breadcrumbJsonLd } from "@/lib/jsonLd";
 import { absoluteUrl } from "@/lib/seo";
 import { CALCULATORS, CALC_HUB_PATH, calcHubLabel, calcPath, calcText } from "@/lib/calculators";
@@ -92,10 +93,16 @@ export default function CalcPage({
                 </section>
 
                 {others.length > 0 && (
-                    <section className="flex flex-col gap-5">
-                        <h2 className="font-bold lg:text-2xl text-xl leading-120">{en ? "Other lab calculators" : "Другие лабораторные калькуляторы"}</h2>
-                        <CalcGrid locale={locale} items={others} />
-                    </section>
+                    <CalcCarousel
+                        title={en ? "Other lab calculators" : "Другие лабораторные калькуляторы"}
+                        prevLabel={en ? "Previous" : "Назад"}
+                        nextLabel={en ? "Next" : "Вперёд"}>
+                        {others.map((c) => (
+                            <li key={c.slug} className="shrink-0 snap-start w-[85%] sm:w-[calc((100%-1.25rem)/2)] lg:w-[calc((100%-2.5rem)/3)]">
+                                <CalcCard locale={locale} c={c} />
+                            </li>
+                        ))}
+                    </CalcCarousel>
                 )}
             </div>
         </>
@@ -105,31 +112,33 @@ export default function CalcPage({
 export function CalcGrid({ locale, items = CALCULATORS }: { locale: string; items?: typeof CALCULATORS }) {
     return (
         <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {items.map((c) => {
-                const t = calcText(c, locale);
-                return (
-                    <li key={c.slug}>
-                        <Link
-                            href={calcPath(c.slug)}
-                            className="group flex h-full flex-col gap-3 rounded-card bg-white p-6 transition-300 hover:text-main">
-                            <span className="grid size-11 place-items-center rounded-main bg-main-5 text-main">
-                                <CalcIcon />
-                            </span>
-                            <span className="text-lg font-semibold leading-130">{t.name}</span>
-                            <span className="text-sm leading-150 text-secondary2">{t.short}</span>
-                            <span className="mt-auto pt-2">
-                                <span className="inline-flex h-11 items-center gap-2 rounded-main bg-main px-4 text-sm font-medium text-white transition-300 group-hover:bg-main-dark">
-                                    {locale === "en" ? "Open calculator" : "Открыть калькулятор"}
-                                    <svg aria-hidden="true" viewBox="0 0 16 16" className="size-3.5">
-                                        <path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
-                                    </svg>
-                                </span>
-                            </span>
-                        </Link>
-                    </li>
-                );
-            })}
+            {items.map((c) => (
+                <li key={c.slug}>
+                    <CalcCard locale={locale} c={c} />
+                </li>
+            ))}
         </ul>
+    );
+}
+
+function CalcCard({ locale, c }: { locale: string; c: (typeof CALCULATORS)[number] }) {
+    const t = calcText(c, locale);
+    return (
+        <Link href={calcPath(c.slug)} className="group flex h-full flex-col gap-3 rounded-card bg-white p-6 transition-300 hover:text-main">
+            <span className="grid size-11 place-items-center rounded-main bg-main-5 text-main">
+                <CalcIcon />
+            </span>
+            <span className="text-lg font-semibold leading-130">{t.name}</span>
+            <span className="text-sm leading-150 text-secondary2">{t.short}</span>
+            <span className="mt-auto pt-2">
+                <span className="inline-flex h-11 items-center gap-2 rounded-main bg-main px-4 text-sm font-medium text-white transition-300 group-hover:bg-main-dark">
+                    {locale === "en" ? "Open calculator" : "Открыть калькулятор"}
+                    <svg aria-hidden="true" viewBox="0 0 16 16" className="size-3.5">
+                        <path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+                    </svg>
+                </span>
+            </span>
+        </Link>
     );
 }
 

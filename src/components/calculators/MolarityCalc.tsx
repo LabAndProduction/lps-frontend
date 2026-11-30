@@ -155,7 +155,7 @@ export default function MolarityCalc({ locale }: { locale: string }) {
                     <label htmlFor="mol-reagent" className="text-sm font-medium">
                         {t.reagent}
                     </label>
-                    <select id="mol-reagent" value={reagent} onChange={(e) => pick(e.target.value)} className="!bg-white !border-gray4 cursor-pointer">
+                    <select id="mol-reagent" value={reagent} onChange={(e) => pick(e.target.value)} className="calc-select !bg-white !border-gray4 cursor-pointer">
                         {REAGENTS.map((r, i) => (
                             <option key={r.formula} value={String(i)}>
                                 {(en ? r.en : r.ru) + " - " + r.formula}

@@ -270,7 +270,7 @@ export default function MassFractionCalc({ locale }: { locale: string }) {
                         <label htmlFor="mf-form" className="text-sm font-medium">
                             {t.form}
                         </label>
-                        <select id="mf-form" value={form} onChange={(e) => pick(e.target.value)} className="!bg-white !border-gray4 cursor-pointer">
+                        <select id="mf-form" value={form} onChange={(e) => pick(e.target.value)} className="calc-select !bg-white !border-gray4 cursor-pointer">
                             <option value="none">{t.formNone}</option>
                             {HYDRATES.map((h, i) => (
                                 <option key={h.formula} value={String(i)}>

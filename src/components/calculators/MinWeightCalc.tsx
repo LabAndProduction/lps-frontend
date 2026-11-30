@@ -193,7 +193,7 @@ export default function MinWeightCalc({ locale }: { locale: string }) {
                             <label htmlFor="mw-series-unit" className="text-sm font-medium">
                                 {t.seriesUnit}
                             </label>
-                            <select id="mw-series-unit" value={serU} onChange={(e) => setSerU(e.target.value)} className="!bg-white !border-gray4 cursor-pointer">
+                            <select id="mw-series-unit" value={serU} onChange={(e) => setSerU(e.target.value)} className="calc-select !bg-white !border-gray4 cursor-pointer">
                                 {units.map((u) => (
                                     <option key={u.key} value={u.key}>
                                         {u.label}
