@@ -8,6 +8,7 @@ import Link from "next/link";
 import { Link as LocaleLink } from "@/i18n/routing";
 import { useLocale } from "next-intl";
 import { BLOG_PATH, blogLabel } from "@/lib/blogLink";
+import { CALC_HUB_PATH, calcHubLabel } from "@/lib/calculators";
 import classNames from "classnames";
 
 export default function HeaderMenu({ categoriesTree, menu, isBtnWithText = true }: IHeaderMenuProps) {
@@ -74,6 +75,12 @@ export default function HeaderMenu({ categoriesTree, menu, isBtnWithText = true 
                                     onClick={() => closeModal()}
                                     className="h-[var(--btn-height)] flex items-center">
                                     {blogLabel(locale)}
+                                </LocaleLink>
+                                <LocaleLink
+                                    href={CALC_HUB_PATH}
+                                    onClick={() => closeModal()}
+                                    className="h-[var(--btn-height)] flex items-center">
+                                    {calcHubLabel(locale)}
                                 </LocaleLink>
                             </div>
                         )}
