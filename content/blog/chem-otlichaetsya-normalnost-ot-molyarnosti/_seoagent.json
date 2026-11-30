@@ -1,0 +1,17 @@
+{
+  "assets": [
+    "public/seoagent-blog/chem-otlichaetsya-normalnost-ot-molyarnosti/12d246a79612bb48.webp"
+  ],
+  "contentHash": "sha256:122bfa9050c043bd9da4724489b2a43850d0edd53ca12c145a4812d47399d58f",
+  "deliveredRef": "chem-otlichaetsya-normalnost-ot-molyarnosti",
+  "firstDeliveredAt": "2026-11-30T14:59:30.986Z",
+  "generatedAt": "2026-11-30T14:59:30.986Z",
+  "id": "98e45695-3196-4558-815b-6948101814ab",
+  "modifiedAt": "2026-11-30T14:59:30.986Z",
+  "planId": "a06c6622-e2b9-4809-9ee8-10c030f0343c",
+  "revisionCount": 0,
+  "schema": "seoagent.blog/v1",
+  "serializer": "blogfs@1.0.0",
+  "source": "manual",
+  "textHash": "sha256:8d15c4875840f4229f817427c2c8afba821a13e7a3fddf39c26b2056cfcc9dfa"
+}

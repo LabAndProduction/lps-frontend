@@ -1,0 +1,39 @@
+{
+  "author": "lab-production-solutions",
+  "bodyFormat": "html",
+  "category": "rastvory-i-raschety",
+  "coverImage": "/seoagent-blog/chem-otlichaetsya-normalnost-ot-molyarnosti/12d246a79612bb48.webp",
+  "defaultLocale": "ru",
+  "features": [
+    "local-assets"
+  ],
+  "focusKeyword": "чем отличается нормальность от молярности",
+  "focusKeywords": [
+    "чем отличается нормальность от молярности",
+    "нормальность раствора",
+    "молярная концентрация эквивалента",
+    "фактор эквивалентности",
+    "как перевести нормальность в молярность",
+    "что значит 0,1 н раствор",
+    "закон эквивалентов для растворов"
+  ],
+  "locales": {
+    "en": {
+      "body": "body.en.html",
+      "excerpt": "Normality vs molarity: the difference is Cₙ = z · Cₘ, where z comes from the reaction. Here are the equivalent factors for H₂SO₄, NaOH, KMnO₄, plus worked numerical problems.",
+      "metaTitle": "Normality vs Molarity: Key Differences with Examples",
+      "title": "Normality vs Molarity: The Equivalent Factor Explained with Examples"
+    },
+    "ru": {
+      "body": "body.ru.html",
+      "excerpt": "Чем отличается нормальность от молярности - Cн = z · Cм, z берут из реакции. Фактор эквивалентности H₂SO₄, NaOH, KMnO₄ и задачи на цифрах.",
+      "metaTitle": "Чем отличается нормальность от молярности - Примеры",
+      "title": "Чем отличается нормальность от молярности - Фактор эквивалентности на примерах"
+    }
+  },
+  "modifiedAt": "2026-11-30T14:59:30.986Z",
+  "publishedAt": "2026-11-30T14:59:30.986Z",
+  "schema": "seoagent.blog/v1",
+  "slug": "chem-otlichaetsya-normalnost-ot-molyarnosti",
+  "status": "published"
+}
