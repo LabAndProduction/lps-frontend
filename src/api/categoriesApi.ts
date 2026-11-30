@@ -13,12 +13,13 @@ import {
     ISingleCategory,
 } from "@/types/api/categories.types";
 
-import { fetchGET } from "./fetch";
+import { fetchGET, SHARED_DATA_REVALIDATE } from "./fetch";
 
 export const getCategoriesTree = async () => {
     return await fetchGET({
         url: "categories/tree",
         tag: "Categories",
+        revalidate: SHARED_DATA_REVALIDATE,
     }).then((data: ICategoriesTree) => data);
 };
 

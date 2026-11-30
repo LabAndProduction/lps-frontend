@@ -1,6 +1,6 @@
 import { ISettings } from "@/types/api/settings.types";
-import { fetchGET } from "./fetch";
+import { fetchGET, SHARED_DATA_REVALIDATE } from "./fetch";
 
 export const getSettings = async () => {
-    return await fetchGET({ url: "settings", tag: "Settings" }).then((data: ISettings) => data);
+    return await fetchGET({ url: "settings", tag: "Settings", revalidate: SHARED_DATA_REVALIDATE }).then((data: ISettings) => data);
 };

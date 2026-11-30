@@ -1,5 +1,5 @@
 import { Locale } from "@/types/api/api.types";
-import { fetchGET } from "./fetch";
+import { fetchGET, SHARED_DATA_REVALIDATE } from "./fetch";
 import { ITexts, TextKey } from "@/types/api/text.types";
 
 export const fetchTexts = async (clientLocale?: Locale) => {
@@ -7,7 +7,7 @@ export const fetchTexts = async (clientLocale?: Locale) => {
 
     // when the API refuses (429 "Too many requests") the keys themselves are shown instead of
     // failing the whole page
-    await fetchGET({ url: "texts", tag: "Texts", clientLocale: clientLocale }).then((data: ITexts) => {
+    await fetchGET({ url: "texts", tag: "Texts", clientLocale: clientLocale, revalidate: SHARED_DATA_REVALIDATE }).then((data: ITexts) => {
         if (data?.data) texts = data;
     });
     return texts;
