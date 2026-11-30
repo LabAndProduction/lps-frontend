@@ -71,6 +71,13 @@ const fetchWithRetry = async (input: string, init: RequestInit, tries = 3): Prom
     }
 };
 
+// Data every page renders in its layout (settings, menus, texts, the category tree) is kept in
+// the Next data cache for an hour instead of being fetched again for each page: the static blog
+// pages (ru + en) asked the API for the same few answers hundreds of times per build and ran into
+// its per-minute limit (builds of 2026-11-30 hung on 429 retries). Admin edits to these appear
+// on the site within an hour.
+export const SHARED_DATA_REVALIDATE = 3600;
+
 export const fetchGET = async ({ url, tag, token, clientLocale, revalidate }: IFetchGetParams) => {
     const locale = clientLocale ? clientLocale : await getLocaleTs();
 
