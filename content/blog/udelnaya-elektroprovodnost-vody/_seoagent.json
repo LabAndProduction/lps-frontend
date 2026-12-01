@@ -1,0 +1,17 @@
+{
+  "assets": [
+    "public/seoagent-blog/udelnaya-elektroprovodnost-vody/e0659d9186982cf9.webp"
+  ],
+  "contentHash": "sha256:4958a3a601e6eef0aa57bebafeabca246f665a702c0d6e4a145a8c49d3e94d54",
+  "deliveredRef": "udelnaya-elektroprovodnost-vody",
+  "firstDeliveredAt": "2026-12-01T08:23:18.433Z",
+  "generatedAt": "2026-12-01T08:23:18.433Z",
+  "id": "ad9e924e-f936-41fe-80a1-1d711fb66d1a",
+  "modifiedAt": "2026-12-01T08:23:18.433Z",
+  "planId": "bf15d17f-6727-4b65-a738-d5bc7af2ae3e",
+  "revisionCount": 0,
+  "schema": "seoagent.blog/v1",
+  "serializer": "blogfs@1.0.0",
+  "source": "manual",
+  "textHash": "sha256:393c74b098ebd117fbae8360efc8c5bb5ea16b1e3501b87c690a858a8591981d"
+}

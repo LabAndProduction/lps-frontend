@@ -1,0 +1,39 @@
+{
+  "author": "lab-production-solutions",
+  "bodyFormat": "html",
+  "category": "ochistka-vody",
+  "coverImage": "/seoagent-blog/udelnaya-elektroprovodnost-vody/e0659d9186982cf9.webp",
+  "defaultLocale": "ru",
+  "features": [
+    "local-assets"
+  ],
+  "focusKeyword": "удельная электропроводность воды",
+  "focusKeywords": [
+    "удельная электропроводность воды",
+    "калибровка кондуктометра",
+    "стандарт проводимости 1413 мкСм/см",
+    "температурная компенсация кондуктометра",
+    "константа ячейки кондуктометра",
+    "электропроводность дистиллированной воды",
+    "проводимость и солесодержание tds"
+  ],
+  "locales": {
+    "en": {
+      "body": "body.en.html",
+      "excerpt": "Specific conductivity of water reflects ion content: distilled is 1–5, deionized up to 1 µS/cm. Calibrate with a 1413 µS/cm standard and convert to 25 °C.",
+      "metaTitle": "Specific Conductivity of Water: Limits and Calibration",
+      "title": "Specific Conductivity of Water: Limits in µS/cm and Conductometer Calibration"
+    },
+    "ru": {
+      "body": "body.ru.html",
+      "excerpt": "Удельная электропроводность воды показывает количество ионов: дистиллят 1-5, деионизованная до 1 мкСм/см. Калибруют стандартом 1413 мкСм/см с пересчётом на 25 °C.",
+      "metaTitle": "Удельная электропроводность воды - Нормы и калибровка",
+      "title": "Удельная электропроводность воды - Нормы в мкСм/см и калибровка кондуктометра"
+    }
+  },
+  "modifiedAt": "2026-12-01T08:23:18.433Z",
+  "publishedAt": "2026-12-01T08:23:18.433Z",
+  "schema": "seoagent.blog/v1",
+  "slug": "udelnaya-elektroprovodnost-vody",
+  "status": "published"
+}
