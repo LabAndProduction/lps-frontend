@@ -1,0 +1,39 @@
+{
+  "author": "lab-production-solutions",
+  "bodyFormat": "html",
+  "category": "rastvory-i-raschety",
+  "coverImage": "/seoagent-blog/kak-postroit-graduirovochnyy-grafik/713a81ae0f976018.webp",
+  "defaultLocale": "ru",
+  "features": [
+    "local-assets"
+  ],
+  "focusKeyword": "как построить градуировочный график",
+  "focusKeywords": [
+    "как построить градуировочный график",
+    "калибровочный график",
+    "градуировочные растворы из стандартного образца",
+    "коэффициент корреляции r2",
+    "сколько точек нужно для градуировочного графика",
+    "уравнение градуировочной прямой в excel",
+    "почему график не проходит через ноль"
+  ],
+  "locales": {
+    "en": {
+      "body": "body.en.html",
+      "excerpt": "How to build a calibration curve: 5–7 standards, the line y = a + b·x, checking with R² and residuals, calculation in Excel, and sample concentration with worked examples.",
+      "metaTitle": "How to Build a Calibration Curve: Standards and R²",
+      "title": "How to Build a Calibration Curve: Standard Series, R², and Linearity Check"
+    },
+    "ru": {
+      "body": "body.ru.html",
+      "excerpt": "Как построить градуировочный график - 5-7 стандартов, прямая y = a + b·x, проверка по R2 и остаткам, расчёт в Excel и концентрация пробы на примерах.",
+      "metaTitle": "Как построить градуировочный график - Стандарты и R2",
+      "title": "Как построить градуировочный график - Серия стандартов, R2 и проверка линейности"
+    }
+  },
+  "modifiedAt": "2026-12-02T13:42:30.659Z",
+  "publishedAt": "2026-12-02T13:42:30.659Z",
+  "schema": "seoagent.blog/v1",
+  "slug": "kak-postroit-graduirovochnyy-grafik",
+  "status": "published"
+}

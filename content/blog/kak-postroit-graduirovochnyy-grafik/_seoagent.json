@@ -1,0 +1,17 @@
+{
+  "assets": [
+    "public/seoagent-blog/kak-postroit-graduirovochnyy-grafik/713a81ae0f976018.webp"
+  ],
+  "contentHash": "sha256:37e1da13a7c587fc3a768b7951455851934eca5f8776bed182b6774847f55183",
+  "deliveredRef": "kak-postroit-graduirovochnyy-grafik",
+  "firstDeliveredAt": "2026-12-02T13:42:30.659Z",
+  "generatedAt": "2026-12-02T13:42:30.659Z",
+  "id": "a36cdb9e-5858-4535-9a25-5e4b271d64b8",
+  "modifiedAt": "2026-12-02T13:42:30.659Z",
+  "planId": "b189529a-282f-4dc1-8b9c-906dc3a0423a",
+  "revisionCount": 0,
+  "schema": "seoagent.blog/v1",
+  "serializer": "blogfs@1.0.0",
+  "source": "manual",
+  "textHash": "sha256:6f23c55b4b15864ff5c74489cc6eae570325457434290e24939e3dbc97c2135b"
+}
