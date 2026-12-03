@@ -1,0 +1,39 @@
+{
+  "author": "lab-production-solutions",
+  "bodyFormat": "html",
+  "category": "laboratornaya-posuda",
+  "coverImage": "/seoagent-blog/opredelenie-plotnosti-piknometrom/13a0994f655ff595.webp",
+  "defaultLocale": "ru",
+  "features": [
+    "local-assets"
+  ],
+  "focusKeyword": "определение плотности пикнометром",
+  "focusKeywords": [
+    "определение плотности пикнометром",
+    "как пользоваться пикнометром",
+    "формула плотности пикнометрическим методом",
+    "калибровка пикнометра водой",
+    "плотность твёрдого вещества пикнометром",
+    "пикнометр или ареометр",
+    "поправка на температуру воды"
+  ],
+  "locales": {
+    "en": {
+      "body": "body.en.html",
+      "excerpt": "Determining density with a pycnometer involves three weighings and the formula ρ = (m₂ - m₀)/(m₁ - m₀)·ρw. Correction for air and water temperature, examples for liquids and powders.",
+      "metaTitle": "Determining Density with a Pycnometer – Formula and Examples",
+      "title": "Determining Density with a Pycnometer – Weighing Procedure and Calculation Example"
+    },
+    "ru": {
+      "body": "body.ru.html",
+      "excerpt": "Определение плотности пикнометром - три взвешивания и формула ρ = (m₂ - m₀)/(m₁ - m₀)·ρв. Поправка на воздух и температуру воды, примеры для жидкости и порошка.",
+      "metaTitle": "Определение плотности пикнометром - Формула и примеры",
+      "title": "Определение плотности пикнометром - Порядок взвешиваний и пример расчёта"
+    }
+  },
+  "modifiedAt": "2026-12-03T11:17:46.284Z",
+  "publishedAt": "2026-12-03T11:17:46.284Z",
+  "schema": "seoagent.blog/v1",
+  "slug": "opredelenie-plotnosti-piknometrom",
+  "status": "published"
+}

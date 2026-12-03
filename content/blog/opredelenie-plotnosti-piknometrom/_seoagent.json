@@ -1,0 +1,17 @@
+{
+  "assets": [
+    "public/seoagent-blog/opredelenie-plotnosti-piknometrom/13a0994f655ff595.webp"
+  ],
+  "contentHash": "sha256:25338198a0a9aec65ab9264f2a9f4aeb8fc8f630a53c89705a2116438e59697b",
+  "deliveredRef": "opredelenie-plotnosti-piknometrom",
+  "firstDeliveredAt": "2026-12-03T11:17:46.284Z",
+  "generatedAt": "2026-12-03T11:17:46.284Z",
+  "id": "58066a01-a267-42bb-9937-2f560b75a922",
+  "modifiedAt": "2026-12-03T11:17:46.284Z",
+  "planId": "0fa4d5c6-2099-4ade-bf55-067f1b8239d3",
+  "revisionCount": 0,
+  "schema": "seoagent.blog/v1",
+  "serializer": "blogfs@1.0.0",
+  "source": "manual",
+  "textHash": "sha256:38e0b9063ba9994788163f136ec009a99ce8ec3ae909c5e2a441a72a6961bac0"
+}
