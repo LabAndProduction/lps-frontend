@@ -1,0 +1,17 @@
+{
+  "assets": [
+    "public/seoagent-blog/obratnoe-pipetirovanie-dozatorom/5ad5cd81ec5bcedf.webp"
+  ],
+  "contentHash": "sha256:3985dfe0da48c995990e62ffc6dbb1c3d2eaf5f22eaaa4fc2f48d2ad551c04f7",
+  "deliveredRef": "obratnoe-pipetirovanie-dozatorom",
+  "firstDeliveredAt": "2026-12-03T12:58:37.348Z",
+  "generatedAt": "2026-12-03T12:58:37.348Z",
+  "id": "3dedfbe2-c7c8-4ed9-b841-955c37fc2288",
+  "modifiedAt": "2026-12-03T12:58:37.348Z",
+  "planId": "99e2165c-43d1-4d56-bf06-78dcc30a6d3a",
+  "revisionCount": 0,
+  "schema": "seoagent.blog/v1",
+  "serializer": "blogfs@1.0.0",
+  "source": "manual",
+  "textHash": "sha256:91ff4e53a2bd1240196db42fa0fee5d2168be4ad6e12e990535905dd59aecdce"
+}

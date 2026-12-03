@@ -1,0 +1,39 @@
+{
+  "author": "lab-production-solutions",
+  "bodyFormat": "html",
+  "category": "osnashchenie-laboratorii",
+  "coverImage": "/seoagent-blog/obratnoe-pipetirovanie-dozatorom/5ad5cd81ec5bcedf.webp",
+  "defaultLocale": "ru",
+  "features": [
+    "local-assets"
+  ],
+  "focusKeyword": "обратное пипетирование",
+  "focusKeywords": [
+    "обратное пипетирование",
+    "прямое и обратное пипетирование разница",
+    "как дозировать глицерин дозатором",
+    "пипетирование вязких жидкостей",
+    "второй упор дозатора",
+    "дозирование пенящихся растворов",
+    "ошибки при работе с дозатором"
+  ],
+  "locales": {
+    "en": {
+      "body": "body.en.html",
+      "excerpt": "Reverse pipetting: aspirate with the second stop and dispense to the first. When to use it for serum, glycerol, and alcohols, step-by-step instructions, and calculation examples.",
+      "metaTitle": "Reverse Pipetting: Technique for Viscous Liquids",
+      "title": "Reverse Pipetting: How to Precisely Dispense Viscous and Foaming Liquids"
+    },
+    "ru": {
+      "body": "body.ru.html",
+      "excerpt": "Обратное пипетирование - набор со второго упора, выдача до первого. Когда применять для сыворотки, глицерина и спиртов, шаги и примеры расчёта.",
+      "metaTitle": "Обратное пипетирование - Техника для вязких жидкостей",
+      "title": "Обратное пипетирование - Как точно дозировать вязкие и пенящиеся жидкости"
+    }
+  },
+  "modifiedAt": "2026-12-03T12:58:37.348Z",
+  "publishedAt": "2026-12-03T12:58:37.348Z",
+  "schema": "seoagent.blog/v1",
+  "slug": "obratnoe-pipetirovanie-dozatorom",
+  "status": "published"
+}
