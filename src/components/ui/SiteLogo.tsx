@@ -39,7 +39,7 @@ export default function SiteLogo({ locale, size = "header" }: { locale: string; 
                     Lab & Production Solutions
                 </span>
                 <span className="uppercase tracking-[0.12em] text-secondary leading-110 whitespace-nowrap sm:text-xs text-[0.625rem]">
-                    {locale == "en" ? "Laboratory equipment" : "Лабораторное оборудование"}
+                    {locale == "en" ? "Your partner in the lab" : "Ваш партнер в лаборатории"}
                 </span>
             </span>
         </span>
