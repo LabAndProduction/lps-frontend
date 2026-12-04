@@ -1,0 +1,17 @@
+{
+  "assets": [
+    "public/seoagent-blog/massovaya-dolya-v-molyarnuyu-kontsentratsiyu/dc22853eb3f5871e.webp"
+  ],
+  "contentHash": "sha256:f9ba04d833c0990b4a7ec268b8f6d942560cebc7ec09e9ed14bf935de5fdee73",
+  "deliveredRef": "massovaya-dolya-v-molyarnuyu-kontsentratsiyu",
+  "firstDeliveredAt": "2026-12-04T16:38:40.487Z",
+  "generatedAt": "2026-12-04T16:38:40.487Z",
+  "id": "fbb52473-292d-4cba-a8c1-60914b6f6b59",
+  "modifiedAt": "2026-12-04T16:38:40.487Z",
+  "planId": "20df5c61-7c3c-4f59-9096-1c3d4b6f5c06",
+  "revisionCount": 0,
+  "schema": "seoagent.blog/v1",
+  "serializer": "blogfs@1.0.0",
+  "source": "manual",
+  "textHash": "sha256:53e930e17a2943a2b9cb29d076aa8d4e666093778a663c80514a4d231faa80f0"
+}

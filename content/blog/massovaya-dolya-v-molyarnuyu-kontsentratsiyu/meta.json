@@ -1,0 +1,39 @@
+{
+  "author": "lab-production-solutions",
+  "bodyFormat": "html",
+  "category": "rastvory-i-raschety",
+  "coverImage": "/seoagent-blog/massovaya-dolya-v-molyarnuyu-kontsentratsiyu/dc22853eb3f5871e.webp",
+  "defaultLocale": "ru",
+  "features": [
+    "local-assets"
+  ],
+  "focusKeyword": "как перевести массовую долю в молярную концентрацию",
+  "focusKeywords": [
+    "как перевести массовую долю в молярную концентрацию",
+    "молярность 37% соляной кислоты",
+    "сколько мл концентрированной кислоты взять",
+    "формула c = 10·ω·ρ/m",
+    "плотность раствора и концентрация",
+    "96% серная кислота сколько моль/л",
+    "таблица плотностей растворов кислот"
+  ],
+  "locales": {
+    "en": {
+      "body": "body.en.html",
+      "excerpt": "How to convert mass fraction to molar concentration - C = 10·ω·ρ/M. Acid table, examples for 37% HCl and 96% H₂SO₄, reverse conversion.",
+      "metaTitle": "How to Convert Mass Fraction to Molar Concentration",
+      "title": "How to Convert Mass Fraction to Molar Concentration - Calculation via Density"
+    },
+    "ru": {
+      "body": "body.ru.html",
+      "excerpt": "Как перевести массовую долю в молярную концентрацию - C = 10·ω·ρ/M. Таблица кислот, примеры для 37% HCl и 96% H₂SO₄, обратный пересчёт.",
+      "metaTitle": "Как перевести массовую долю в молярную концентрацию",
+      "title": "Как перевести массовую долю в молярную концентрацию - Расчёт через плотность"
+    }
+  },
+  "modifiedAt": "2026-12-04T16:38:40.487Z",
+  "publishedAt": "2026-12-04T16:38:40.487Z",
+  "schema": "seoagent.blog/v1",
+  "slug": "massovaya-dolya-v-molyarnuyu-kontsentratsiyu",
+  "status": "published"
+}
