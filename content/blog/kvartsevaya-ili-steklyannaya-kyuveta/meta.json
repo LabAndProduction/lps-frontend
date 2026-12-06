@@ -1,0 +1,39 @@
+{
+  "author": "lab-production-solutions",
+  "bodyFormat": "html",
+  "category": "spektroskopiya",
+  "coverImage": "/seoagent-blog/kvartsevaya-ili-steklyannaya-kyuveta/6e346bde0a3a5883.webp",
+  "defaultLocale": "ru",
+  "features": [
+    "local-assets"
+  ],
+  "focusKeyword": "кварцевая или стеклянная кювета",
+  "focusKeywords": [
+    "кварцевая или стеклянная кювета",
+    "кюветы для спектрофотометра",
+    "кварцевая кювета для уф",
+    "пластиковые кюветы для спектрофотометра",
+    "длина оптического пути кюветы",
+    "как мыть кварцевые кюветы",
+    "как отличить кварцевую кювету от стеклянной"
+  ],
+  "locales": {
+    "en": {
+      "body": "body.en.html",
+      "excerpt": "Quartz or glass cuvette: below 320 nm you need quartz or UV plastic; from 400 nm glass or plastic works. Choosing the path length, verifying material, and cleaning.",
+      "metaTitle": "Quartz vs. Glass Cuvette: Choosing for UV and Visible",
+      "title": "Quartz vs. Glass Cuvettes: Which to Choose for UV and Visible Range"
+    },
+    "ru": {
+      "body": "body.ru.html",
+      "excerpt": "Кварцевая или стеклянная кювета: ниже 320 нм нужен кварц или UV-пластик, от 400 нм подойдёт стекло или пластик. Выбор оптического пути, проверка материала и мытьё.",
+      "metaTitle": "Кварцевая или стеклянная кювета - Выбор для УФ и видимой",
+      "title": "Кварцевая или стеклянная кювета - Какую брать для УФ и видимой области"
+    }
+  },
+  "modifiedAt": "2026-12-06T13:46:10.831Z",
+  "publishedAt": "2026-12-06T13:46:10.831Z",
+  "schema": "seoagent.blog/v1",
+  "slug": "kvartsevaya-ili-steklyannaya-kyuveta",
+  "status": "published"
+}

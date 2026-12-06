@@ -1,0 +1,17 @@
+{
+  "assets": [
+    "public/seoagent-blog/kvartsevaya-ili-steklyannaya-kyuveta/6e346bde0a3a5883.webp"
+  ],
+  "contentHash": "sha256:6015e22accba44616eb42a830883f88dd46e5e6fe25b8a9c5185cf7675f1be18",
+  "deliveredRef": "kvartsevaya-ili-steklyannaya-kyuveta",
+  "firstDeliveredAt": "2026-12-06T13:46:10.831Z",
+  "generatedAt": "2026-12-06T13:46:10.831Z",
+  "id": "ffced1d7-03a6-4f80-afff-14d4f9996fc0",
+  "modifiedAt": "2026-12-06T13:46:10.831Z",
+  "planId": "40e38092-6854-4fce-9705-1ad68b768d04",
+  "revisionCount": 0,
+  "schema": "seoagent.blog/v1",
+  "serializer": "blogfs@1.0.0",
+  "source": "manual",
+  "textHash": "sha256:0a2d9e92b66496409e091b89e1abfbff4522ccd52f590bf0b26132913e44bcaf"
+}
