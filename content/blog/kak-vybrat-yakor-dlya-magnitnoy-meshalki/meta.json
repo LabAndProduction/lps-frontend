@@ -1,0 +1,39 @@
+{
+  "author": "lab-production-solutions",
+  "bodyFormat": "html",
+  "category": "osnashchenie-laboratorii",
+  "coverImage": "/seoagent-blog/kak-vybrat-yakor-dlya-magnitnoy-meshalki/7408bf3623b23160.webp",
+  "defaultLocale": "ru",
+  "features": [
+    "local-assets"
+  ],
+  "focusKeyword": "как выбрать якорь для магнитной мешалки",
+  "focusKeywords": [
+    "как выбрать якорь для магнитной мешалки",
+    "якорь магнитной мешалки прыгает",
+    "якорь не крутится на магнитной мешалке",
+    "размер магнитного якоря под колбу",
+    "якорь с кольцом по центру зачем",
+    "как достать якорь из колбы",
+    "какую скорость ставить на магнитной мешалке"
+  ],
+  "locales": {
+    "en": {
+      "body": "body.en.html",
+      "excerpt": "How to choose a stir bar for a magnetic stirrer: length 1/2–2/3 of the vessel bottom, a pivot ring or oval shape, stepwise speed increase—and why the stir bar jumps.",
+      "metaTitle": "How to Choose a Stir Bar for a Magnetic Stirrer: Size and Shape",
+      "title": "How to Choose a Stir Bar for a Magnetic Stirrer: Size, Shape, and Why It Jumps"
+    },
+    "ru": {
+      "body": "body.ru.html",
+      "excerpt": "Как выбрать якорь для магнитной мешалки: длина 1/2-2/3 дна посуды, кольцо по центру или овал, разгон ступенями - и почему якорь прыгает.",
+      "metaTitle": "Как выбрать якорь для магнитной мешалки - Размер и форма",
+      "title": "Как выбрать якорь для магнитной мешалки - Размер, форма и почему он прыгает"
+    }
+  },
+  "modifiedAt": "2026-12-07T09:18:16.994Z",
+  "publishedAt": "2026-12-07T09:18:16.994Z",
+  "schema": "seoagent.blog/v1",
+  "slug": "kak-vybrat-yakor-dlya-magnitnoy-meshalki",
+  "status": "published"
+}

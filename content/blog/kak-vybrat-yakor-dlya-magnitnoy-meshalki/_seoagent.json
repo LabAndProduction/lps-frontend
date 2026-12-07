@@ -1,0 +1,17 @@
+{
+  "assets": [
+    "public/seoagent-blog/kak-vybrat-yakor-dlya-magnitnoy-meshalki/7408bf3623b23160.webp"
+  ],
+  "contentHash": "sha256:9003956479707fd92ec6f1ae1f611b446fd90bc12df8babed75e4be41dcd005a",
+  "deliveredRef": "kak-vybrat-yakor-dlya-magnitnoy-meshalki",
+  "firstDeliveredAt": "2026-12-07T09:18:16.994Z",
+  "generatedAt": "2026-12-07T09:18:16.994Z",
+  "id": "fda9d906-b180-4733-b7e9-80f00d5b7440",
+  "modifiedAt": "2026-12-07T09:18:16.994Z",
+  "planId": "1308308e-0f17-44a0-bcea-b932abc14f65",
+  "revisionCount": 0,
+  "schema": "seoagent.blog/v1",
+  "serializer": "blogfs@1.0.0",
+  "source": "manual",
+  "textHash": "sha256:3285bacea302fa5b14aa3b7b5140a38a7e1c425adb7d5232723cae2f1cc79d96"
+}
