@@ -1,0 +1,39 @@
+{
+  "author": "lab-production-solutions",
+  "bodyFormat": "html",
+  "category": "standarty-i-reaktivy",
+  "coverImage": "/seoagent-blog/popravochnyy-koeffitsient-rastvora/df7d4a67234ff13d.webp",
+  "defaultLocale": "ru",
+  "features": [
+    "local-assets"
+  ],
+  "focusKeyword": "поправочный коэффициент раствора",
+  "focusKeywords": [
+    "поправочный коэффициент раствора",
+    "титр раствора",
+    "установка титра раствора",
+    "как рассчитать поправочный коэффициент",
+    "стандартизация раствора гидроксида натрия",
+    "установочное вещество для титрования",
+    "титр по определяемому веществу"
+  ],
+  "locales": {
+    "en": {
+      "body": "body.en.html",
+      "excerpt": "The correction factor K = C_actual / C_theoretical is determined from three portions of a standard. Formulas, examples for NaOH, HCl, thiosulfate, and verification intervals.",
+      "metaTitle": "Correction Factor of a Solution – Calculation and Titer Setting",
+      "title": "Correction Factor of a Solution – How to Set the Titer and How Often to Verify It"
+    },
+    "ru": {
+      "body": "body.ru.html",
+      "excerpt": "Поправочный коэффициент раствора K = Cфакт / Cтеор находят по трём навескам стандарта. Формулы, примеры для NaOH, HCl, тиосульфата и сроки проверки.",
+      "metaTitle": "Поправочный коэффициент раствора - Расчёт и установка титра",
+      "title": "Поправочный коэффициент раствора - Как установить титр и как часто его проверять"
+    }
+  },
+  "modifiedAt": "2026-12-08T12:20:44.145Z",
+  "publishedAt": "2026-12-08T12:20:44.145Z",
+  "schema": "seoagent.blog/v1",
+  "slug": "popravochnyy-koeffitsient-rastvora",
+  "status": "published"
+}

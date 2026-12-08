@@ -1,0 +1,17 @@
+{
+  "assets": [
+    "public/seoagent-blog/popravochnyy-koeffitsient-rastvora/df7d4a67234ff13d.webp"
+  ],
+  "contentHash": "sha256:2da3602e28cfe6cc1f19a3028edb712060295072737d80a238cde90911a1c437",
+  "deliveredRef": "popravochnyy-koeffitsient-rastvora",
+  "firstDeliveredAt": "2026-12-08T12:20:44.145Z",
+  "generatedAt": "2026-12-08T12:20:44.145Z",
+  "id": "e98fc775-0855-4d9e-ba29-065109a43009",
+  "modifiedAt": "2026-12-08T12:20:44.145Z",
+  "planId": "b3fdab8b-3d7f-4280-8af9-499a1678f3f0",
+  "revisionCount": 0,
+  "schema": "seoagent.blog/v1",
+  "serializer": "blogfs@1.0.0",
+  "source": "manual",
+  "textHash": "sha256:39c52dcabde9ffdd3793c330d58d21d6896db0e9937b2ac8f33341a83077c777"
+}
