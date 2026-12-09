@@ -1,0 +1,39 @@
+{
+  "author": "lab-production-solutions",
+  "bodyFormat": "html",
+  "category": "osnashchenie-laboratorii",
+  "coverImage": "/seoagent-blog/gradusy-briksa-refraktometr/d2d4f24e79bb9caa.webp",
+  "defaultLocale": "ru",
+  "features": [
+    "local-assets"
+  ],
+  "focusKeyword": "градусы брикса",
+  "focusKeywords": [
+    "градусы брикса",
+    "как пользоваться рефрактометром",
+    "что такое брикс",
+    "показатель преломления nd",
+    "калибровка рефрактометра дистиллированной водой",
+    "температурная компенсация рефрактометра",
+    "содержание сухих веществ в соке"
+  ],
+  "locales": {
+    "en": {
+      "body": "body.en.html",
+      "excerpt": "Brix degrees are grams of sucrose per 100 g of solution. How a refractometer converts nD to °Brix, water calibration, temperature and acid corrections.",
+      "metaTitle": "Brix Degrees: Measuring Sugar with a Refractometer",
+      "title": "Brix Degrees: How to Measure Sugar with a Refractometer and Calibrate It with Water"
+    },
+    "ru": {
+      "body": "body.ru.html",
+      "excerpt": "Градусы Брикса - это граммы сахарозы в 100 г раствора. Как рефрактометр переводит nD в °Brix, калибровка по воде, поправки на температуру и кислоту.",
+      "metaTitle": "Градусы Брикса - Измерение сахара рефрактометром",
+      "title": "Градусы Брикса - Как измерить сахар рефрактометром и откалибровать его водой"
+    }
+  },
+  "modifiedAt": "2026-12-09T09:00:17.593Z",
+  "publishedAt": "2026-12-09T09:00:17.593Z",
+  "schema": "seoagent.blog/v1",
+  "slug": "gradusy-briksa-refraktometr",
+  "status": "published"
+}

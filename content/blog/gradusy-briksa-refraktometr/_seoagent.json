@@ -1,0 +1,17 @@
+{
+  "assets": [
+    "public/seoagent-blog/gradusy-briksa-refraktometr/d2d4f24e79bb9caa.webp"
+  ],
+  "contentHash": "sha256:aaa8a32e10a722444bd9463e0e78fc2f90fd660b23989e1511c1cd9d8520184e",
+  "deliveredRef": "gradusy-briksa-refraktometr",
+  "firstDeliveredAt": "2026-12-09T09:00:17.593Z",
+  "generatedAt": "2026-12-09T09:00:17.593Z",
+  "id": "754af601-ade8-498e-8228-bb787fe04d59",
+  "modifiedAt": "2026-12-09T09:00:17.593Z",
+  "planId": "094be530-b5e5-4828-b260-619da8582dfe",
+  "revisionCount": 0,
+  "schema": "seoagent.blog/v1",
+  "serializer": "blogfs@1.0.0",
+  "source": "manual",
+  "textHash": "sha256:d5901e8dc92b3989c5091a70a913e86d3fd6e176631b0754694ce2e7882f51bf"
+}
