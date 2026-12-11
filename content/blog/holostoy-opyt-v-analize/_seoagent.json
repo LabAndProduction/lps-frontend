@@ -1,0 +1,17 @@
+{
+  "assets": [
+    "public/seoagent-blog/holostoy-opyt-v-analize/90c44ef679f6be92.webp"
+  ],
+  "contentHash": "sha256:3a746e5bdeffe141d7acd5e52b823a790e4a3c3016438bc3a94e43ce47e30ed6",
+  "deliveredRef": "holostoy-opyt-v-analize",
+  "firstDeliveredAt": "2026-12-11T11:05:09.620Z",
+  "generatedAt": "2026-12-11T11:05:09.620Z",
+  "id": "e4826c60-9654-482d-a541-7195e0dd6a71",
+  "modifiedAt": "2026-12-11T11:05:09.620Z",
+  "planId": "455a785c-916c-47a6-acea-b63c24576b9e",
+  "revisionCount": 0,
+  "schema": "seoagent.blog/v1",
+  "serializer": "blogfs@1.0.0",
+  "source": "manual",
+  "textHash": "sha256:a14190afc2e30d795ba14e69dfbd66e53058ffd0ba7adf3de7ae9a677ff6dbd2"
+}

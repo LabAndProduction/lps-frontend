@@ -1,0 +1,39 @@
+{
+  "author": "lab-production-solutions",
+  "bodyFormat": "html",
+  "category": "rastvory-i-raschety",
+  "coverImage": "/seoagent-blog/holostoy-opyt-v-analize/90c44ef679f6be92.webp",
+  "defaultLocale": "ru",
+  "features": [
+    "local-assets"
+  ],
+  "focusKeyword": "холостой опыт",
+  "focusKeywords": [
+    "холостой опыт",
+    "холостая проба",
+    "поправка на холостой опыт",
+    "контрольный опыт в анализе",
+    "фон реактивов и воды",
+    "раствор сравнения",
+    "как часто ставить холостой опыт"
+  ],
+  "locales": {
+    "en": {
+      "body": "body.en.html",
+      "excerpt": "A blank is the entire analytical procedure run without a sample. Here's how to subtract it in titration, photometry, and AAS, how it differs from a reference solution, and when a blank should raise a red flag.",
+      "metaTitle": "Blank Determination: How to Subtract It from Your Analytical Result",
+      "title": "Blank Determination: Why It Matters and How to Subtract It from Your Result"
+    },
+    "ru": {
+      "body": "body.ru.html",
+      "excerpt": "Холостой опыт - весь анализ без пробы. Как вычесть его в титровании, фотометрии и ААС, чем он отличается от раствора сравнения и когда он подозрителен.",
+      "metaTitle": "Холостой опыт - Как вычесть его из результата анализа",
+      "title": "Холостой опыт - Зачем он нужен и как вычесть его из результата"
+    }
+  },
+  "modifiedAt": "2026-12-11T11:05:09.620Z",
+  "publishedAt": "2026-12-11T11:05:09.620Z",
+  "schema": "seoagent.blog/v1",
+  "slug": "holostoy-opyt-v-analize",
+  "status": "published"
+}
