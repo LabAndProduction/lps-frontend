@@ -1,0 +1,17 @@
+{
+  "assets": [
+    "public/seoagent-blog/kakie-rastvory-hranyat-v-temnoy-posude/f8e529b0105754f9.webp"
+  ],
+  "contentHash": "sha256:2a5ff219ebc4a05b20dbc54ba519be7f89e5d9b466d21e1cbcb9de73d53da6d1",
+  "deliveredRef": "kakie-rastvory-hranyat-v-temnoy-posude",
+  "firstDeliveredAt": "2026-12-13T16:19:58.864Z",
+  "generatedAt": "2026-12-13T16:19:58.864Z",
+  "id": "e5b3c922-5df6-4922-b986-a6cd7fed619d",
+  "modifiedAt": "2026-12-13T16:19:58.864Z",
+  "planId": "e9fd627e-0e51-48c2-ac3e-570fbe024064",
+  "revisionCount": 0,
+  "schema": "seoagent.blog/v1",
+  "serializer": "blogfs@1.0.0",
+  "source": "manual",
+  "textHash": "sha256:c99df8d15fb54cecf01d960b19213d2cf65ed90993c575a35df44f90e941b7e9"
+}

@@ -1,0 +1,39 @@
+{
+  "author": "lab-production-solutions",
+  "bodyFormat": "html",
+  "category": "laboratornaya-posuda",
+  "coverImage": "/seoagent-blog/kakie-rastvory-hranyat-v-temnoy-posude/f8e529b0105754f9.webp",
+  "defaultLocale": "ru",
+  "features": [
+    "local-assets"
+  ],
+  "focusKeyword": "какие растворы хранят в темной посуде",
+  "focusKeywords": [
+    "какие растворы хранят в темной посуде",
+    "янтарная бутыль для реактивов",
+    "в чем хранить раствор щелочи",
+    "хранение раствора нитрата серебра",
+    "хранение светочувствительных реактивов",
+    "почему щелочь не хранят в стекле со шлифом",
+    "бутыль hdpe для реактивов"
+  ],
+  "locales": {
+    "en": {
+      "body": "body.en.html",
+      "excerpt": "Which solutions require dark containers: AgNO₃, KMnO₄, iodine, thiosulfate, H₂O₂. Alkalis and Trilon B go in HDPE. A table of containers, closures, and titer calculation examples.",
+      "metaTitle": "Which Solutions Are Stored in Dark Containers—Containers and Closures",
+      "title": "Which Solutions Are Stored in Amber Glass, Polyethylene, and What Closures to Use"
+    },
+    "ru": {
+      "body": "body.ru.html",
+      "excerpt": "Какие растворы хранят в темной посуде: AgNO₃, KMnO₄, йод, тиосульфат, H₂O₂. Щелочи и трилон Б - в HDPE. Таблица тары, пробки и примеры расчёта титра.",
+      "metaTitle": "Какие растворы хранят в темной посуде - Тара и пробки",
+      "title": "Какие растворы хранят в темной посуде - Янтарное стекло, полиэтилен и пробки"
+    }
+  },
+  "modifiedAt": "2026-12-13T16:19:58.864Z",
+  "publishedAt": "2026-12-13T16:19:58.864Z",
+  "schema": "seoagent.blog/v1",
+  "slug": "kakie-rastvory-hranyat-v-temnoy-posude",
+  "status": "published"
+}
