@@ -9,10 +9,11 @@ import ProductPrice from "../ProductPrice";
 import ProductBadge from "../badges/ProductBadge";
 import ProductArticleNumber from "../ProductArticleNumber";
 import classNames from "classnames";
+import { productPath } from "@/lib/catalog/path";
 
 export default function ProductCard({ product, className }: IProductCardProps) {
     const { text } = useText();
-    const { id, slug, img, name, discount, sku } = product;
+    const { img, name, discount, sku } = product;
 
     return (
         <div
@@ -20,7 +21,7 @@ export default function ProductCard({ product, className }: IProductCardProps) {
                 "group flex flex-col gap-3 sm:p-4 p-3 rounded-card relative bg-white h-full min-[360px]:max-w-[18.75rem] max-w-[20.625rem]",
                 className,
             )}>
-            <Link href={`/product/${id}-${slug}`} className="@container flex-center">
+            <Link href={productPath(product)} className="@container flex-center">
                 <NextImage
                     width={200}
                     height={200}
@@ -40,7 +41,7 @@ export default function ProductCard({ product, className }: IProductCardProps) {
                     {sku && sku.length > 0 && <ProductArticleNumber articleNumber={sku} />}
                     <div className="flex flex-col gap-2 grow justify-between">
                         <Link
-                            href={`/product/${id}-${slug}`}
+                            href={productPath(product)}
                             className="leading-125 hover:text-main text-sm line-clamp-2 h-[2.25rem]">
                             {name}
                         </Link>
@@ -49,7 +50,7 @@ export default function ProductCard({ product, className }: IProductCardProps) {
                 </div>
                 <div className="flex gap-1">
                     <Link
-                        href={`/product/${id}-${slug}`}
+                        href={productPath(product)}
                         className="gray-btn rounded-round-btn sm:flex hidden grow px-1">
                         {text("Подробнее")}
                     </Link>

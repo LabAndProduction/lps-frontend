@@ -25,6 +25,15 @@ const nextConfig: NextConfig = {
     async rewrites() {
         return [{ source: "/storage/:path*", destination: `https://${process.env.PATTERN || "api.lps.uz"}/storage/:path*` }];
     },
+    // product photos get a new file only when the photo is replaced in the admin
+    async headers() {
+        return [
+            {
+                source: "/images/tovary/:file*",
+                headers: [{ key: "Cache-Control", value: "public, max-age=604800, stale-while-revalidate=86400" }],
+            },
+        ];
+    },
     async redirects() {
         return [
             {

@@ -5,6 +5,7 @@ import { useText } from "@/context/text.context";
 import { IProductCardSmallProps } from "@/types/props/ui.types";
 import NextImage from "../NextImage";
 import useIsLoggedIn from "@/hooks/useIsLoggedIn";
+import { productPath } from "@/lib/catalog/path";
 
 export default function ProductCardSmall({ product }: IProductCardSmallProps) {
     const { text } = useText();
@@ -12,7 +13,7 @@ export default function ProductCardSmall({ product }: IProductCardSmallProps) {
 
     return (
         <Link
-            href={`/product/${product.id}-${product.slug}`}
+            href={productPath(product)}
             className={
                 "@container flex sm:flex-row flex-col sm:items-center gap-[0.875rem] bg-white p-[0.875rem] h-full border border-t-0 border-l-0 border-gray3"
             }>

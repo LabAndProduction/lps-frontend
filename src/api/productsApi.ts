@@ -65,10 +65,11 @@ export const getProduct = async ({ productId, revalidate }: IGetProductParams) =
     }).then((data: ISingleProduct) => data);
 };
 
-export const getProductAttributes = async ({ productId, clientLocale }: IGetProductAttributesParams) => {
+export const getProductAttributes = async ({ productId, clientLocale, revalidate }: IGetProductAttributesParams) => {
     return await fetchGET({
         url: `products/${productId}/attributes`,
         tag: "Products",
+        revalidate,
         clientLocale,
     }).then((data: IProductAttributes) => data);
 };

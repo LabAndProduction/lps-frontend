@@ -9,6 +9,8 @@ export interface IProducts {
 export interface IProduct {
     id: number;
     slug: string;
+    // the address on the site, added by src/lib/catalog (see productPath)
+    path?: string;
     product_group_id: number | null;
     name: string;
     url: string;
@@ -199,5 +201,6 @@ export interface IGetProductParams {
 }
 export interface IGetProductAttributesParams {
     productId: number;
+    revalidate?: number;
     clientLocale?: Locale;
 }

@@ -3,6 +3,7 @@ import { CALCULATORS, CALC_HUB_PATH, calcPath } from "@/lib/calculators";
 import { routing } from "@/i18n/routing";
 import { ILocalization } from "@/types/api/api.types";
 import { absoluteUrl, entityPaths, LocalePaths, productLanguages, samePaths, siteImage } from "@/lib/seo";
+import { catalogPages } from "@/lib/catalog/store";
 import { Locale } from "@/types/api/api.types";
 
 // /sitemap.xml: every public page in Russian and English, each entry naming its twin in
@@ -14,14 +15,7 @@ interface IEntity {
     slug: string;
     localization: ILocalization;
     url?: string;
-    img?: string | null;
-    gallery?: { original?: string | null }[] | null;
 }
-
-// A product's photos at their lps.uz addresses (the API host is closed to search engines).
-const productImages = (p: IEntity): string[] => [
-    ...new Set([p.img, ...(p.gallery ?? []).map((g) => g.original)].map(siteImage).filter((src): src is string => !!src)),
-];
 
 const API = process.env.API;
 
@@ -71,9 +65,8 @@ function entry(paths: LocalePaths, priority: number, langs: readonly Locale[] = 
 }
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-    const [categories, products, brands, news, pages] = await Promise.all([
+    const [categories, brands, news, pages] = await Promise.all([
         api<{ data: IEntity[] }>("categories").then((d) => d?.data ?? []),
-        all("products?quantity=36"),
         all("brands/"),
         all("publications?quantity=50"),
         api<{ data: IEntity[] }>("pages").then((d) => d?.data ?? []),
@@ -86,7 +79,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         ...entry(samePaths(CALC_HUB_PATH), 0.6),
         ...CALCULATORS.flatMap((c) => entry(samePaths(calcPath(c.slug)), 0.7)),
         ...categories.flatMap((c) => entry(entityPaths("/categories", c.id, c.localization), 0.9)),
-        ...products.flatMap((p) => entry(entityPaths("/product", p.id, p.localization), 0.8, productLanguages, productImages(p))),
+        // products and their photos come from the site's own catalogue
+        ...catalogPages().flatMap((p) =>
+            entry(samePaths(p.path), 0.8, productLanguages, p.photos.map(siteImage).filter((src): src is string => !!src)),
+        ),
         ...brands.flatMap((b) => entry(entityPaths("/brands", b.id, b.localization), 0.6)),
         ...news.flatMap((n) => entry(entityPaths("/news", n.id, n.localization), 0.4)),
         // the info pages (delivery, payment, warranty…); "О компании" is /about, the

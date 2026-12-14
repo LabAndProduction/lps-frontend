@@ -8,6 +8,7 @@ import NextImage from "../NextImage";
 import ProductPrice from "../ProductPrice";
 import ProductBadge from "../badges/ProductBadge";
 import ProductArticleNumber from "../ProductArticleNumber";
+import { productPath } from "@/lib/catalog/path";
 
 export default function RowProductCard({ product }: IRowProductCardProps) {
     const { text } = useText();
@@ -15,7 +16,7 @@ export default function RowProductCard({ product }: IRowProductCardProps) {
         <div className="group custom-block gap-3 px-3 sm:py-4 py-3 relative">
             <div className="relative">
                 <Link
-                    href={`/product/${product.id}-${product.slug}`}
+                    href={productPath(product)}
                     className="@container flex-center sm:size-[12.5rem] sm:min-w-[12.5rem] sm:min-h-[12.5rem] min-[420px]:size-[10rem] min-[420px]:min-w-[10rem] min-[420px]:min-h-[10rem] min-[390px]:size-[8rem] min-[390px]:min-w-[8rem] min-[390px]:min-h-[8rem] size-[6rem] min-w-[6rem] min-h-[6rem]">
                     <NextImage
                         width={200}
@@ -36,7 +37,7 @@ export default function RowProductCard({ product }: IRowProductCardProps) {
                 <div className="flex flex-col gap-4">
                     <div className="flex justify-between items-center gap-4 relative sm:pr-0 pr-9">
                         <Link
-                            href={`/product/${product.id}-${product.slug}`}
+                            href={productPath(product)}
                             className="leading-125 hover:text-main lg:text-2xl md:text-xl sm:text-lg min-[420px]:text-base text-sm">
                             {product.name}
                         </Link>
@@ -59,7 +60,7 @@ export default function RowProductCard({ product }: IRowProductCardProps) {
 
                     <div className="flex items-center gap-2">
                         <Link
-                            href={`/product/${product.id}-${product.slug}`}
+                            href={productPath(product)}
                             className="sm:flex hidden gray-btn rounded-round-btn sm:min-w-[11rem] sm:w-fit w-full">
                             {text("Подробнее")}
                         </Link>

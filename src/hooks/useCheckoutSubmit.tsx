@@ -13,6 +13,7 @@ import { useCart } from "@/context/cart.context";
 import { useText } from "@/context/text.context";
 import { ICartLine } from "@/types/context/cart.context.types";
 import { absoluteUrl } from "@/lib/seo";
+import { productPath } from "@/lib/catalog/path";
 
 const sum = (value: number) => `${new Intl.NumberFormat("ru-RU").format(value)} сум`;
 
@@ -25,7 +26,7 @@ function orderText(values: ICheckoutForm, lines: ICartLine[], pricedTotal: numbe
             product.current_price > 0
                 ? `${quantity} шт. x ${sum(product.current_price)} = ${sum(product.current_price * quantity)}`
                 : `${quantity} шт., цена по запросу`;
-        return `${i + 1}) ${product.name}${product.sku ? ` (арт. ${product.sku})` : ""} - ${price}\n${absoluteUrl("ru", `/product/${product.id}-${product.slug}`)}`;
+        return `${i + 1}) ${product.name}${product.sku ? ` (арт. ${product.sku})` : ""} - ${price}\n${absoluteUrl("ru", productPath(product))}`;
     });
     const total =
         pricedTotal > 0

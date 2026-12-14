@@ -22,6 +22,8 @@ export const absoluteUrl = (locale: string, path: string = "/") => `${SITE_URL}$
 // The API's "no-image" placeholder is not a photo of anything - undefined for it.
 export function siteImage(src?: string | null): string | undefined {
     if (!src || src.includes("no-image")) return undefined;
+    // the site's own copy (public/images/tovary)
+    if (src.startsWith("/")) return `${SITE_URL}${src}`;
     const m = src.match(/^https?:\/\/[^/]+(\/storage\/.+)$/);
     return m ? `${SITE_URL}${m[1]}` : src;
 }
