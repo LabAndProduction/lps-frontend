@@ -1,0 +1,48 @@
+# Keeps the site's own copy of the catalogue (content/catalog, public/images/tovary) equal to the
+# admin: twice a day, and by hand from the Actions tab. Nothing changed - no commit, no deploy.
+name: Sync the catalogue
+
+on:
+  schedule:
+    - cron: "0 1,13 * * *" # 06:00 and 18:00 in Tashkent
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write # to start the deploy: a push made by a workflow does not start others
+
+concurrency:
+  group: sync-catalog
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      # only sharp is needed, outside the project so that package files stay untouched
+      - run: npm install --no-save --no-package-lock --ignore-scripts=false --prefix "$RUNNER_TEMP/tools" sharp@0.35 && ln -s "$RUNNER_TEMP/tools/node_modules" node_modules
+      - run: node scripts/sync-catalog.mjs
+        env:
+          API_URL: https://api.lps.uz/api/v2/
+      - name: Commit and deploy
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add content/catalog public/images/tovary
+          if git diff --cached --quiet; then
+            echo "The catalogue has not changed"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "catalog: update from the admin"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          gh workflow run deploy.yml --ref main

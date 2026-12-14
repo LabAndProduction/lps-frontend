@@ -1,6 +1,7 @@
-import { IFetchGetParams, IFetchMutateParams } from "@/types/api/api.types";
+import { IFetchGetParams, IFetchMutateParams, Tag } from "@/types/api/api.types";
 import { getLocaleTs } from "@/utils/getLocaleTs";
 import { deleteCookie } from "cookies-next";
+import { withCatalog } from "@/lib/catalog/decorate";
 
 const API_URL = process.env.API;
 
@@ -78,6 +79,9 @@ const fetchWithRetry = async (input: string, init: RequestInit, tries = 3): Prom
 // on the site within an hour.
 export const SHARED_DATA_REVALIDATE = 3600;
 
+// answers with products in them: they get the site's addresses and photos
+const PRODUCT_TAGS: Tag[] = ["Products", "ProductGroup", "Cart", "Wishlist", "Compare", "Orders"];
+
 export const fetchGET = async ({ url, tag, token, clientLocale, revalidate }: IFetchGetParams) => {
     const locale = clientLocale ? clientLocale : await getLocaleTs();
 
@@ -106,7 +110,7 @@ export const fetchGET = async ({ url, tag, token, clientLocale, revalidate }: IF
                 if (window && window.location) window.location.reload();
                 return;
             }
-            return response.json();
+            return PRODUCT_TAGS.includes(tag) ? response.json().then(withCatalog) : response.json();
         })
         .catch((err) => {
             throw err;

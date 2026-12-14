@@ -10,6 +10,7 @@ import Icon from "@/components/ui/Icon";
 import Quantity from "@/components/ui/formElements/Quantity";
 import RemoveFromCart from "@/components/pages/cart/RemoveFromCart";
 import useIsLoggedIn from "@/hooks/useIsLoggedIn";
+import { productPath } from "@/lib/catalog/path";
 
 // The cart that slides in from the right after «В корзину»: the products with their quantities,
 // the sum and the way on to checkout or to the cart page.
@@ -80,7 +81,7 @@ export default function CartDrawer() {
                             {lines.map(({ product, quantity }) => (
                                 <li key={product.id} className="flex gap-4 py-4">
                                     <Link
-                                        href={`/product/${product.id}-${product.slug}`}
+                                        href={productPath(product)}
                                         onClick={close}
                                         className="flex-center shrink-0 size-20 rounded-main bg-white border border-gray4 p-1">
                                         <NextImage
@@ -93,7 +94,7 @@ export default function CartDrawer() {
                                     </Link>
                                     <div className="flex flex-col gap-2 min-w-0 grow">
                                         <Link
-                                            href={`/product/${product.id}-${product.slug}`}
+                                            href={productPath(product)}
                                             onClick={close}
                                             className="text-sm leading-130 line-clamp-2 hover:text-main">
                                             {product.name}

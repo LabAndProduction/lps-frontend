@@ -1,6 +1,7 @@
 import "../../../../../content/seoagent-blog"; // SEO Agent: статьи блога в сборке (Cloudflare Workers)
 import { notFound } from "next/navigation";
 import { seoBlogPost, seoBlogStaticParams, seoBlogMetadata, SeoBlogArticle } from "@webnumseoagent/next/blog";
+import { withNewProductLinks } from "@/lib/catalog/store";
 export const dynamic = "force-static";
 export const dynamicParams = true;
 
@@ -22,5 +23,5 @@ export default async function BlogPostPage({ params }: { params: Promise<{ local
   const { slug, locale } = await params;
   const post = await seoBlogPost(slug, { locale });
   if (!post) notFound();
-  return <SeoBlogArticle post={post} locale={locale} />;
+  return <SeoBlogArticle post={{ ...post, bodyHtml: withNewProductLinks(post.bodyHtml) }} locale={locale} />;
 }

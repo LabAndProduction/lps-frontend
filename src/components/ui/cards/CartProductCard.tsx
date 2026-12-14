@@ -9,6 +9,7 @@ import ProductPrice from "../ProductPrice";
 import { useText } from "@/context/text.context";
 import CompareButton from "../buttons/CompareButton";
 import NextImage from "../NextImage";
+import { productPath } from "@/lib/catalog/path";
 
 export default function CartProductCard({ product, quantity }: ICartProductCardProps) {
     const { text } = useText();
@@ -16,7 +17,7 @@ export default function CartProductCard({ product, quantity }: ICartProductCardP
         <div className="@container last:border-none border-b border-gray4 last:pb-0 pb-6">
             <div className="flex sm:gap-5 gap-2 flex-row flex-col">
                 <div className="relative">
-                    <Link href={`/product/${product.id}-${product.slug}`} className="flex-center self-start">
+                    <Link href={productPath(product)} className="flex-center self-start">
                         <NextImage
                             src={product.img}
                             alt={product.name}
@@ -29,7 +30,7 @@ export default function CartProductCard({ product, quantity }: ICartProductCardP
                 <div className="flex sm:flex-row flex-col justify-between sm:gap-10 @[26.25rem]:gap-5 gap-2 w-full">
                     <div className="flex flex-col gap-3">
                         <Link
-                            href={`/product/${product.id}-${product.slug}`}
+                            href={productPath(product)}
                             className="font-medium leading-150 sm:text-base text-sm hover:text-main line-clamp-2">
                             {product.name}
                         </Link>

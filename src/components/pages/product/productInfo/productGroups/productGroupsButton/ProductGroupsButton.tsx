@@ -4,6 +4,7 @@ import { IProductGroupsButtonProps } from "@/types/props/pages.types";
 import NextImage from "@/components/ui/NextImage";
 import { useRouter } from "@/i18n/routing";
 import { useEffect, useState } from "react";
+import { productPath } from "@/lib/catalog/path";
 
 export default function ProductGroupsButton({
     groupAttrVal,
@@ -68,7 +69,7 @@ export default function ProductGroupsButton({
             productGroup.data.products.forEach(({ attribute_value_ids, product }) => {
                 if (attribute_value_ids.includes(groupAttrVal.id)) {
                     // push to the first match with button attrValId
-                    push(`/product/${product.id}-${product.slug}`, {
+                    push(productPath(product), {
                         scroll: false,
                     });
                 }
@@ -76,7 +77,7 @@ export default function ProductGroupsButton({
         } else {
             // push to existing combination
             if (filteredArr[0] && filteredArr[0].id && filteredArr[0].slug) {
-                push(`/product/${filteredArr[0].id}-${filteredArr[0].slug}`, {
+                push(productPath(filteredArr[0]), {
                     scroll: false,
                 });
             }

@@ -107,7 +107,8 @@ export default function ProductGallery({ product }: IProductGalleryProps) {
                     className="swiper-with-grid product-gallery bg-white">
                     {gallery.map((item, id) => (
                         <SwiperSlide key={id} className="h-auto flex">
-                            <Link
+                            {/* a plain link: the language prefix must not get into a file's address */}
+                            <a
                                 data-fancybox="gallery"
                                 href={item.original}
                                 className="flex-center grow min-h-0 h-full lg:p-6 p-2 outline-none">
@@ -115,10 +116,11 @@ export default function ProductGallery({ product }: IProductGalleryProps) {
                                     width={480}
                                     height={480}
                                     src={item.original}
-                                    alt={name}
+                                    alt={id ? `${name} - фото ${id + 1}` : name}
+                                    priority={id === 0}
                                     className="size-full object-contain"
                                 />
-                            </Link>
+                            </a>
                         </SwiperSlide>
                     ))}
                     {videos.map((video, id) => (

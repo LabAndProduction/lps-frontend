@@ -9,6 +9,9 @@ export interface ICategoryPageParams {
     params: Promise<{ id: string }>;
     searchParams: Promise<ICategoryPageSearchParams>;
 }
+export interface ICatalogProductPageParams {
+    params: Promise<{ slug: string }>;
+}
 export interface IProductPageParams {
     params: Promise<{ id: string }>;
 }

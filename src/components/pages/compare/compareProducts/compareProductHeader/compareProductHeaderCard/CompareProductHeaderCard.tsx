@@ -11,6 +11,7 @@ import NextImage from "@/components/ui/NextImage";
 import classNames from "classnames";
 import ProductBadge from "@/components/ui/badges/ProductBadge";
 import CartButton from "@/components/ui/buttons/CartButton";
+import { productPath } from "@/lib/catalog/path";
 
 export default function CompareProductHeaderCard({ product, colWidthClassname }: ICompareProductHeaderCardProps) {
     const { removeProduct } = useCompare();
@@ -20,7 +21,7 @@ export default function CompareProductHeaderCard({ product, colWidthClassname }:
         <th>
             <div className={classNames(colWidthClassname, "flex flex-col gap-3 relative w-full pr-3")}>
                 <div className="relative flex flex-col gap-[0.625rem] items-baseline justify-between">
-                    <Link href={`/product/${product.id}-${product.slug}`} className="flex-center p-1 w-full @container">
+                    <Link href={productPath(product)} className="flex-center p-1 w-full @container">
                         <NextImage
                             width={250}
                             height={250}
@@ -37,7 +38,7 @@ export default function CompareProductHeaderCard({ product, colWidthClassname }:
 
                     <div className="flex flex-col gap-[0.625rem] grow text-start w-full">
                         <Link
-                            href={`/product/${product.id}-${product.slug}`}
+                            href={productPath(product)}
                             className="font-semibold hover:text-main line-clamp-2 leading-120 h-[2.4375rem]">
                             {product.name}
                         </Link>

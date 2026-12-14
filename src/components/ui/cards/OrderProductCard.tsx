@@ -7,13 +7,14 @@ import { IInstallmentPrice } from "@/types/api/products.types";
 import NextImage from "@/components/ui/NextImage";
 import { useEffect, useState } from "react";
 import { IOrderProductCardProps } from "@/types/props/ui.types";
+import { productPath } from "@/lib/catalog/path";
 
 export default function OrderProductCard({ product, quantity }: IOrderProductCardProps) {
     const { text } = useText();
 
     return (
         <div className="flex gap-5 border-b border-gray2 pb-5">
-            <Link href={`/product/${product.id}-${product.slug}`} className="flex">
+            <Link href={productPath(product)} className="flex">
                 <NextImage
                     width={100}
                     height={100}
@@ -23,7 +24,7 @@ export default function OrderProductCard({ product, quantity }: IOrderProductCar
                 />
             </Link>
             <div className="grow flex flex-col gap-4">
-                <Link href={`/product/${product.id}-${product.slug}`} className="leading-140 text-sm hover:text-main">
+                <Link href={productPath(product)} className="leading-140 text-sm hover:text-main">
                     {product.name}
                 </Link>
 

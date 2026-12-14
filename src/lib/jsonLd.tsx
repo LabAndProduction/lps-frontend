@@ -83,7 +83,6 @@ export function productJsonLd(product: IProductForLd, url: string, fallbackDescr
     const images = [
         ...new Set(
             [product.img, ...(product.gallery || []).map((g) => g.original)]
-                .filter((src): src is string => typeof src === "string" && isUrl(src))
                 .map(siteImage)
                 .filter((src): src is string => !!src),
         ),
