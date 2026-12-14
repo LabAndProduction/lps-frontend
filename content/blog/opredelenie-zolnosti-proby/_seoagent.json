@@ -1,0 +1,17 @@
+{
+  "assets": [
+    "public/seoagent-blog/opredelenie-zolnosti-proby/381a0b37a87fedd8.webp"
+  ],
+  "contentHash": "sha256:67a0694ba55ca588d9ec034981e26111aaf5e533d551cc229cb8b41a65637b62",
+  "deliveredRef": "opredelenie-zolnosti-proby",
+  "firstDeliveredAt": "2026-12-14T11:38:11.677Z",
+  "generatedAt": "2026-12-14T11:38:11.677Z",
+  "id": "482c4544-b3bd-4f5a-bdd5-1d900b4562bf",
+  "modifiedAt": "2026-12-14T11:38:11.677Z",
+  "planId": "774db222-5564-46ba-a03d-da617728d6bd",
+  "revisionCount": 0,
+  "schema": "seoagent.blog/v1",
+  "serializer": "blogfs@1.0.0",
+  "source": "manual",
+  "textHash": "sha256:8e6dce658a6c4e7fa4df776b2c0f469a1dad2439f07f56936bda11c3f2940b0c"
+}

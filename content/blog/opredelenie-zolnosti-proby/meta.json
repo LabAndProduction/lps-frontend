@@ -1,0 +1,39 @@
+{
+  "author": "lab-production-solutions",
+  "bodyFormat": "html",
+  "category": "probopodgotovka",
+  "coverImage": "/seoagent-blog/opredelenie-zolnosti-proby/381a0b37a87fedd8.webp",
+  "defaultLocale": "ru",
+  "features": [
+    "local-assets"
+  ],
+  "focusKeyword": "определение зольности",
+  "focusKeywords": [
+    "определение зольности",
+    "зольность муки",
+    "массовая доля золы формула",
+    "температура озоления 550",
+    "общая и нерастворимая зола",
+    "почему зола чёрная",
+    "сколько озолять до постоянной массы"
+  ],
+  "locales": {
+    "en": {
+      "body": "body.en.html",
+      "excerpt": "Determination of ash content - ashing at 525-550 °C (flour 600-900 °C) to constant mass and calculation w = (m₂ - m₀)/(m₁ - m₀)·100 % with examples.",
+      "metaTitle": "Determination of Ash Content - Regimes, Formula, and Examples",
+      "title": "Determination of Ash Content - Temperature, Time, and Calculation of Ash Mass Fraction"
+    },
+    "ru": {
+      "body": "body.ru.html",
+      "excerpt": "Определение зольности - озоление при 525-550 °C (мука 600-900 °C) до постоянной массы и расчёт w = (m₂ - m₀)/(m₁ - m₀)·100 % с примерами.",
+      "metaTitle": "Определение зольности - Режимы, формула и примеры",
+      "title": "Определение зольности - Температура, время и расчёт массовой доли золы"
+    }
+  },
+  "modifiedAt": "2026-12-14T11:38:11.677Z",
+  "publishedAt": "2026-12-14T11:38:11.677Z",
+  "schema": "seoagent.blog/v1",
+  "slug": "opredelenie-zolnosti-proby",
+  "status": "published"
+}
