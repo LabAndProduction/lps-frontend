@@ -1,0 +1,17 @@
+{
+  "assets": [
+    "public/seoagent-blog/predel-obnaruzheniya-kak-rasschitat/383066280990ac5c.webp"
+  ],
+  "contentHash": "sha256:cca9020e5f7eff3e773c135d38c5cb602ba7215cfca085d075ce785e6685104f",
+  "deliveredRef": "predel-obnaruzheniya-kak-rasschitat",
+  "firstDeliveredAt": "2026-12-15T15:22:44.131Z",
+  "generatedAt": "2026-12-15T15:22:44.131Z",
+  "id": "30efc9fe-0a0a-461c-8d78-27a597aa4774",
+  "modifiedAt": "2026-12-15T15:22:44.131Z",
+  "planId": "c3c0e439-7378-4595-a86f-f02f626c6f13",
+  "revisionCount": 0,
+  "schema": "seoagent.blog/v1",
+  "serializer": "blogfs@1.0.0",
+  "source": "manual",
+  "textHash": "sha256:1dd3e1bf415e8e6a0a971c2166361448394225e73416364c9f02fd2c1b98ed90"
+}

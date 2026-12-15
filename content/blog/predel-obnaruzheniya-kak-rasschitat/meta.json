@@ -1,0 +1,39 @@
+{
+  "author": "lab-production-solutions",
+  "bodyFormat": "html",
+  "category": "spektroskopiya",
+  "coverImage": "/seoagent-blog/predel-obnaruzheniya-kak-rasschitat/383066280990ac5c.webp",
+  "defaultLocale": "ru",
+  "features": [
+    "local-assets"
+  ],
+  "focusKeyword": "предел обнаружения",
+  "focusKeywords": [
+    "предел обнаружения",
+    "предел количественного определения",
+    "как рассчитать предел обнаружения",
+    "lod и loq",
+    "отношение сигнал шум",
+    "расчёт по стандартному отклонению фона",
+    "чувствительность метода"
+  ],
+  "locales": {
+    "en": {
+      "body": "body.en.html",
+      "excerpt": "Limit of detection: LOD = 3·s₀/b, LOQ = 10·s₀/b. Calculation from blank, calibration curve, and signal-to-noise ratio with examples, plus what 'less than 0.01 mg/L' really means.",
+      "metaTitle": "Limit of Detection and LOQ - How to Calculate from Blank and Calibration Curve",
+      "title": "Limit of Detection and Limit of Quantitation - How to Calculate"
+    },
+    "ru": {
+      "body": "body.ru.html",
+      "excerpt": "Предел обнаружения - LOD = 3·s₀/b, LOQ = 10·s₀/b. Расчёт по фону, по градуировке и по сигнал/шум на примерах и смысл записи «менее 0,01 мг/л».",
+      "metaTitle": "Предел обнаружения и LOQ - Как рассчитать по фону и графику",
+      "title": "Предел обнаружения и предел количественного определения - Как рассчитать"
+    }
+  },
+  "modifiedAt": "2026-12-15T15:22:44.131Z",
+  "publishedAt": "2026-12-15T15:22:44.131Z",
+  "schema": "seoagent.blog/v1",
+  "slug": "predel-obnaruzheniya-kak-rasschitat",
+  "status": "published"
+}
