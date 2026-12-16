@@ -1,0 +1,17 @@
+{
+  "assets": [
+    "public/seoagent-blog/kak-prigotovit-rastvor-iz-fiksanala/901745d080c6650b.webp"
+  ],
+  "contentHash": "sha256:a3f966821ef74b7a58f351e9a41cba64db19a68faec3a9aa5fdd7e0e27c7245e",
+  "deliveredRef": "kak-prigotovit-rastvor-iz-fiksanala",
+  "firstDeliveredAt": "2026-12-16T08:35:07.705Z",
+  "generatedAt": "2026-12-16T08:35:07.705Z",
+  "id": "7b805373-578d-42a4-9cde-4c8e0683aa5b",
+  "modifiedAt": "2026-12-16T08:35:07.705Z",
+  "planId": "8c19aed5-318a-4759-a480-6568cf541d81",
+  "revisionCount": 0,
+  "schema": "seoagent.blog/v1",
+  "serializer": "blogfs@1.0.0",
+  "source": "manual",
+  "textHash": "sha256:931d092afb263ff347dcc0a5d5636f61980a89934c7f6f763bcceac49379488d"
+}

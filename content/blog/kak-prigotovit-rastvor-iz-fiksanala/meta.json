@@ -1,0 +1,39 @@
+{
+  "author": "lab-production-solutions",
+  "bodyFormat": "html",
+  "category": "standarty-i-reaktivy",
+  "coverImage": "/seoagent-blog/kak-prigotovit-rastvor-iz-fiksanala/901745d080c6650b.webp",
+  "defaultLocale": "ru",
+  "features": [
+    "local-assets"
+  ],
+  "focusKeyword": "как приготовить раствор из фиксанала",
+  "focusKeywords": [
+    "как приготовить раствор из фиксанала",
+    "стандарт-титр что это",
+    "фиксанал 0,1 н",
+    "как вскрыть ампулу фиксанала",
+    "срок хранения раствора из фиксанала",
+    "чем фиксанал отличается от навески",
+    "фиксанал на 1 литр"
+  ],
+  "locales": {
+    "en": {
+      "body": "body.en.html",
+      "excerpt": "How to prepare a solution from a fixanal: break the ampoule with a pestle over a funnel, rinse everything into a 1 L volumetric flask, and bring to the mark at 20 °C. Calculations and storage.",
+      "metaTitle": "How to Prepare a Solution from a Fixanal: Step-by-Step",
+      "title": "How to Prepare a Solution from a Fixanal: Transferring the Ampoule to a Volumetric Flask Without Loss"
+    },
+    "ru": {
+      "body": "body.ru.html",
+      "excerpt": "Как приготовить раствор из фиксанала - пробить ампулу бойком над воронкой, смыть всё в мерную колбу на 1 л, довести до метки при 20 °C. Расчёты и хранение.",
+      "metaTitle": "Как приготовить раствор из фиксанала - Пошагово",
+      "title": "Как приготовить раствор из фиксанала - Перенос ампулы в мерную колбу без потерь"
+    }
+  },
+  "modifiedAt": "2026-12-16T08:35:07.705Z",
+  "publishedAt": "2026-12-16T08:35:07.705Z",
+  "schema": "seoagent.blog/v1",
+  "slug": "kak-prigotovit-rastvor-iz-fiksanala",
+  "status": "published"
+}
