@@ -1,0 +1,17 @@
+{
+  "assets": [
+    "public/seoagent-blog/grafitovaya-pech-aas/9cfff9a92e0e9bf8.webp"
+  ],
+  "contentHash": "sha256:da81df312cee25669ad41696e3472250618d7f5858acb368efe96ec3d4d0e99d",
+  "deliveredRef": "grafitovaya-pech-aas",
+  "firstDeliveredAt": "2026-12-16T13:26:09.590Z",
+  "generatedAt": "2026-12-16T13:26:09.590Z",
+  "id": "bb2c25a9-6f64-479b-b78b-12e1a262417b",
+  "modifiedAt": "2026-12-16T13:26:09.590Z",
+  "planId": "6e0433b2-b40a-4ccf-b6f0-120603266ac7",
+  "revisionCount": 0,
+  "schema": "seoagent.blog/v1",
+  "serializer": "blogfs@1.0.0",
+  "source": "manual",
+  "textHash": "sha256:7b1252b133cc01529e72cb0a138c1febdad3d0fc2e3250e942228f276c3845cd"
+}

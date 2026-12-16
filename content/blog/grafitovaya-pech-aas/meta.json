@@ -1,0 +1,39 @@
+{
+  "author": "lab-production-solutions",
+  "bodyFormat": "html",
+  "category": "spektroskopiya",
+  "coverImage": "/seoagent-blog/grafitovaya-pech-aas/9cfff9a92e0e9bf8.webp",
+  "defaultLocale": "ru",
+  "features": [
+    "local-assets"
+  ],
+  "focusKeyword": "графитовая печь аас",
+  "focusKeywords": [
+    "графитовая печь аас",
+    "электротермическая атомизация",
+    "пламенная атомно-абсорбционная спектрометрия",
+    "лампа с полым катодом",
+    "срок службы графитовой кюветы",
+    "пламя ацетилен-воздух",
+    "объём пробы для графитовой печи"
+  ],
+  "locales": {
+    "en": {
+      "body": "body.en.html",
+      "excerpt": "A graphite furnace AAS is 100–1000 times more sensitive than flame and needs only 10–50 µL of sample. How to choose the mode based on your regulatory limit, calculations, and consumables.",
+      "metaTitle": "Graphite Furnace AAS: Differences from Flame and How to Choose a Mode",
+      "title": "Graphite Furnace AAS: How It Differs from Flame Atomization"
+    },
+    "ru": {
+      "body": "body.ru.html",
+      "excerpt": "Графитовая печь ААС в 100-1000 раз чувствительнее пламени и берёт 10-50 мкл пробы. Как выбрать режим по нормативу, расчёты и расходники.",
+      "metaTitle": "Графитовая печь ААС - Отличия от пламени и выбор режима",
+      "title": "Графитовая печь ААС - Чем отличается от пламенной атомизации"
+    }
+  },
+  "modifiedAt": "2026-12-16T13:26:09.590Z",
+  "publishedAt": "2026-12-16T13:26:09.590Z",
+  "schema": "seoagent.blog/v1",
+  "slug": "grafitovaya-pech-aas",
+  "status": "published"
+}
