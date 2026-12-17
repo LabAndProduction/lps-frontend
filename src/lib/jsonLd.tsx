@@ -77,6 +77,16 @@ interface IProductForLd {
     img?: string | null;
     gallery?: { original: string }[] | null;
     categories?: { name: string }[] | null;
+    current_price?: number | null;
+    in_stock?: number | null;
+    stock_info_code?: string | null;
+}
+
+// "Под заказ" (codes 1 and 3) is a back order; a product the cart can't take is out of stock
+function availability({ in_stock, stock_info_code }: IProductForLd): string {
+    if (stock_info_code === "1" || stock_info_code === "3") return "https://schema.org/BackOrder";
+    if ((in_stock ?? 0) > 0) return "https://schema.org/InStock";
+    return stock_info_code === "0" ? "https://schema.org/OutOfStock" : "https://schema.org/BackOrder";
 }
 
 export function productJsonLd(product: IProductForLd, url: string, fallbackDescription: string): Json {
@@ -98,5 +108,19 @@ export function productJsonLd(product: IProductForLd, url: string, fallbackDescr
         ...(images.length ? { image: images } : {}),
         ...(product.brand_name ? { brand: { "@type": "Brand", name: product.brand_name } } : {}),
         ...(product.categories?.[0]?.name ? { category: product.categories[0].name } : {}),
+        // Google wants offers (or reviews) on a Product; a "price on request" product has no price to give
+        ...((product.current_price ?? 0) > 0
+            ? {
+                  offers: {
+                      "@type": "Offer",
+                      url,
+                      price: product.current_price,
+                      priceCurrency: "UZS",
+                      availability: availability(product),
+                      itemCondition: "https://schema.org/NewCondition",
+                      seller: { "@id": `${SITE_URL}/#organization` },
+                  },
+              }
+            : {}),
     };
 }
