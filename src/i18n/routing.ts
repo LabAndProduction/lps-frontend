@@ -7,6 +7,9 @@ export const routing = defineRouting({
     localePrefix: "as-needed",
     localeCookie: false,
     localeDetection: false,
+    // hreflang comes from the page <head> (seo.ts), which knows which versions are indexed;
+    // the middleware's Link header used http:// and named untranslated (noindex) English pages
+    alternateLinks: false,
 });
 
 // Lightweight wrappers around Next.js' navigation APIs
