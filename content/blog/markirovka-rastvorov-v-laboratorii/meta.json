@@ -1,0 +1,39 @@
+{
+  "author": "lab-production-solutions",
+  "bodyFormat": "html",
+  "category": "standarty-i-reaktivy",
+  "coverImage": "/seoagent-blog/markirovka-rastvorov-v-laboratorii/c6248cd7dbceb770.webp",
+  "defaultLocale": "ru",
+  "features": [
+    "local-assets"
+  ],
+  "focusKeyword": "маркировка растворов в лаборатории",
+  "focusKeywords": [
+    "маркировка растворов в лаборатории",
+    "журнал приготовления растворов",
+    "срок годности рабочего раствора",
+    "что писать на этикетке раствора",
+    "как подписать пробу в лаборатории",
+    "этикетка на реактив по glp",
+    "учет приготовленных растворов"
+  ],
+  "locales": {
+    "en": {
+      "body": "body.en.html",
+      "excerpt": "Labeling solutions in the lab means a label with name, concentration, number, preparation and expiry dates, preparer, and a logbook entry with that number.",
+      "metaTitle": "Labeling Solutions in the Lab – Label and Logbook",
+      "title": "Labeling Solutions in the Lab – What to Write on the Label and in the Logbook"
+    },
+    "ru": {
+      "body": "body.ru.html",
+      "excerpt": "Маркировка растворов в лаборатории - это этикетка с названием, концентрацией, номером, датами приготовления и годности, исполнителем и строка журнала с этим номером.",
+      "metaTitle": "Маркировка растворов в лаборатории - Этикетка и журнал",
+      "title": "Маркировка растворов в лаборатории - Что писать на этикетке и в журнале"
+    }
+  },
+  "modifiedAt": "2026-12-18T11:03:12.198Z",
+  "publishedAt": "2026-12-18T11:03:12.198Z",
+  "schema": "seoagent.blog/v1",
+  "slug": "markirovka-rastvorov-v-laboratorii",
+  "status": "published"
+}

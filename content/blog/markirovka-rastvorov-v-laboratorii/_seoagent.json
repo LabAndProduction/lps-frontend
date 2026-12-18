@@ -1,0 +1,17 @@
+{
+  "assets": [
+    "public/seoagent-blog/markirovka-rastvorov-v-laboratorii/c6248cd7dbceb770.webp"
+  ],
+  "contentHash": "sha256:66673d155e8294cafdaf6d8c68043fccdede05a2523bba05d667693655f76511",
+  "deliveredRef": "markirovka-rastvorov-v-laboratorii",
+  "firstDeliveredAt": "2026-12-18T11:03:12.198Z",
+  "generatedAt": "2026-12-18T11:03:12.198Z",
+  "id": "a9c0c369-9de0-45b6-81dc-398465a3cc3f",
+  "modifiedAt": "2026-12-18T11:03:12.198Z",
+  "planId": "f288a6ef-65ec-4f80-8004-72dc7e99faf5",
+  "revisionCount": 0,
+  "schema": "seoagent.blog/v1",
+  "serializer": "blogfs@1.0.0",
+  "source": "manual",
+  "textHash": "sha256:a8ad0e8bc94e70d1557a162c3dba7c8726ad0f3f640af9ba78a9b784b4c68ae7"
+}
