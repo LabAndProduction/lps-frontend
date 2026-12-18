@@ -1,0 +1,39 @@
+{
+  "author": "lab-production-solutions",
+  "bodyFormat": "html",
+  "category": "ochistka-vody",
+  "coverImage": "/seoagent-blog/otbor-prob-vody-na-mikrobiologiyu/f2641e705748c585.webp",
+  "defaultLocale": "ru",
+  "features": [
+    "local-assets"
+  ],
+  "focusKeyword": "отбор проб воды на микробиологию",
+  "focusKeywords": [
+    "отбор проб воды на микробиологию",
+    "стерильная тара для отбора проб воды",
+    "сколько хранить пробу воды до анализа",
+    "как отобрать пробу воды из крана",
+    "тиосульфат натрия в пробе хлорированной воды",
+    "транспортировка проб воды на холоде",
+    "объём пробы воды для мембранной фильтрации"
+  ],
+  "locales": {
+    "en": {
+      "body": "body.en.html",
+      "excerpt": "Microbiological water sampling: use sterile containers, flame the tap and flush for 10 minutes, add 10 mg sodium thiosulfate per 500 mL, collect at least 500 mL, and deliver at 4–10 °C within 6 hours.",
+      "metaTitle": "Microbiological Water Sampling – Containers, Volume, Deadlines",
+      "title": "Microbiological Water Sampling – Sterile Containers, Volume, and Delivery Deadlines"
+    },
+    "ru": {
+      "body": "body.ru.html",
+      "excerpt": "Отбор проб воды на микробиологию: стерильная тара, обжиг крана и 10 минут спуска, тиосульфат 10 мг на 500 мл, объём от 500 мл, доставка при 4-10 °C до 6 ч.",
+      "metaTitle": "Отбор проб воды на микробиологию - Тара, объём, сроки",
+      "title": "Отбор проб воды на микробиологию - Стерильная тара, объём и сроки доставки"
+    }
+  },
+  "modifiedAt": "2026-12-18T11:03:29.364Z",
+  "publishedAt": "2026-12-18T11:03:29.364Z",
+  "schema": "seoagent.blog/v1",
+  "slug": "otbor-prob-vody-na-mikrobiologiyu",
+  "status": "published"
+}

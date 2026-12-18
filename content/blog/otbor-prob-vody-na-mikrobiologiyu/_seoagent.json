@@ -1,0 +1,17 @@
+{
+  "assets": [
+    "public/seoagent-blog/otbor-prob-vody-na-mikrobiologiyu/f2641e705748c585.webp"
+  ],
+  "contentHash": "sha256:c94dc76da2caafeaf8e30b386ca209a7bfa4d248f31e63ed292cc6bd3472b054",
+  "deliveredRef": "otbor-prob-vody-na-mikrobiologiyu",
+  "firstDeliveredAt": "2026-12-18T11:03:29.364Z",
+  "generatedAt": "2026-12-18T11:03:29.364Z",
+  "id": "3bc62282-e516-41ae-b826-eafebabed59a",
+  "modifiedAt": "2026-12-18T11:03:29.364Z",
+  "planId": "b74fba17-2b1a-482c-a07b-82fb558df546",
+  "revisionCount": 0,
+  "schema": "seoagent.blog/v1",
+  "serializer": "blogfs@1.0.0",
+  "source": "manual",
+  "textHash": "sha256:fff5744b6843eeeeb3edfc24b232c811e2bd5e20fcfa4d5b659ed25e481288dc"
+}
