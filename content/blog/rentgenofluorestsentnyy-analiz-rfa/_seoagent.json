@@ -1,0 +1,17 @@
+{
+  "assets": [
+    "public/seoagent-blog/rentgenofluorestsentnyy-analiz-rfa/fff4d71a907c02c4.webp"
+  ],
+  "contentHash": "sha256:951e1f45e00e13086c446cec930cda694d1b33fe5117569e9ec65e40861cc178",
+  "deliveredRef": "rentgenofluorestsentnyy-analiz-rfa",
+  "firstDeliveredAt": "2026-12-19T06:13:30.688Z",
+  "generatedAt": "2026-12-19T06:13:30.688Z",
+  "id": "14525160-bfde-4f55-86e0-f137eced2eb2",
+  "modifiedAt": "2026-12-19T06:13:30.688Z",
+  "planId": "1813405a-eac7-4eb4-b883-f24a553041c5",
+  "revisionCount": 0,
+  "schema": "seoagent.blog/v1",
+  "serializer": "blogfs@1.0.0",
+  "source": "manual",
+  "textHash": "sha256:7c20b44b1fe288f45d7cd2492ac8a9d75479624d0095f2fce4d4779232c7c453"
+}

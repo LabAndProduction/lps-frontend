@@ -1,0 +1,39 @@
+{
+  "author": "lab-production-solutions",
+  "bodyFormat": "html",
+  "category": "spektroskopiya",
+  "coverImage": "/seoagent-blog/rentgenofluorestsentnyy-analiz-rfa/fff4d71a907c02c4.webp",
+  "defaultLocale": "ru",
+  "features": [
+    "local-assets"
+  ],
+  "focusKeyword": "рентгенофлуоресцентный анализ",
+  "focusKeywords": [
+    "рентгенофлуоресцентный анализ",
+    "принцип рфа",
+    "энергодисперсионный рфа edxrf",
+    "подготовка проб для рфа",
+    "майларовая плёнка для кювет рфа",
+    "почему рфа плохо видит лёгкие элементы",
+    "элементный анализ без растворения пробы"
+  ],
+  "locales": {
+    "en": {
+      "body": "body.en.html",
+      "excerpt": "X-ray fluorescence analysis identifies elements from Na to U by their secondary emission: the principle of XRF, detection limits, light elements, and sample preparation.",
+      "metaTitle": "X-ray Fluorescence Analysis: The Principle of XRF and Sample Prep",
+      "title": "X-ray Fluorescence Analysis: How XRF Works and What It Can Measure"
+    },
+    "ru": {
+      "body": "body.ru.html",
+      "excerpt": "Рентгенофлуоресцентный анализ определяет элементы от Na до U по вторичному излучению: принцип РФА, пределы, лёгкие элементы и подготовка проб.",
+      "metaTitle": "Рентгенофлуоресцентный анализ - Принцип РФА и пробы",
+      "title": "Рентгенофлуоресцентный анализ - Как работает РФА и что им можно измерить"
+    }
+  },
+  "modifiedAt": "2026-12-19T06:13:30.688Z",
+  "publishedAt": "2026-12-19T06:13:30.688Z",
+  "schema": "seoagent.blog/v1",
+  "slug": "rentgenofluorestsentnyy-analiz-rfa",
+  "status": "published"
+}
