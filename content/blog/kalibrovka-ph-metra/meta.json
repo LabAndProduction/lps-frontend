@@ -1,0 +1,39 @@
+{
+  "author": "lab-production-solutions",
+  "bodyFormat": "html",
+  "category": "servis",
+  "coverImage": "/seoagent-blog/kalibrovka-ph-metra/04aa118a1d23bff8.webp",
+  "defaultLocale": "ru",
+  "features": [
+    "local-assets"
+  ],
+  "focusKeyword": "калибровка pH-метра",
+  "focusKeywords": [
+    "калибровка ph метра",
+    "калибровка ph метра по трем точкам",
+    "калибровка ph метра по двум точкам",
+    "калибровка ph метра milwaukee",
+    "как откалибровать ph метр",
+    "буферные растворы для калибровки ph метра",
+    "наклон электрода ph"
+  ],
+  "locales": {
+    "en": {
+      "body": "body.en.html",
+      "excerpt": "Calibrating a pH meter with two or three points: which buffers to use, how to account for temperature, what electrode slope means, and why the meter won't accept a point.",
+      "metaTitle": "pH Meter Calibration: Two-Point and Three-Point Procedure",
+      "title": "pH Meter Calibration: Two-Point and Three-Point Procedure and Common Mistakes"
+    },
+    "ru": {
+      "body": "body.ru.html",
+      "excerpt": "Калибровка pH-метра по двум и трём точкам: какие буферы взять, как учесть температуру, что значит наклон электрода и почему прибор не принимает точку.",
+      "metaTitle": "Калибровка pH-метра - Порядок по двум и трём точкам",
+      "title": "Калибровка pH-метра - Порядок по двум и трём точкам и частые ошибки"
+    }
+  },
+  "modifiedAt": "2026-12-27T15:26:25.752Z",
+  "publishedAt": "2026-12-27T15:26:25.752Z",
+  "schema": "seoagent.blog/v1",
+  "slug": "kalibrovka-ph-metra",
+  "status": "published"
+}

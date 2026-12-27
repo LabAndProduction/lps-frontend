@@ -1,0 +1,17 @@
+{
+  "assets": [
+    "public/seoagent-blog/kalibrovka-ph-metra/04aa118a1d23bff8.webp"
+  ],
+  "contentHash": "sha256:5754d021b957841eaff48c9b07c3a8e1720ce7a9d891f09d877c1a2957f568f0",
+  "deliveredRef": "kalibrovka-ph-metra",
+  "firstDeliveredAt": "2026-12-27T15:26:25.752Z",
+  "generatedAt": "2026-12-27T15:26:25.752Z",
+  "id": "cd29121d-d566-44cd-9694-155a06d2bb47",
+  "modifiedAt": "2026-12-27T15:26:25.752Z",
+  "planId": "35d29425-e8b2-4b5f-8602-1707959f76cd",
+  "revisionCount": 0,
+  "schema": "seoagent.blog/v1",
+  "serializer": "blogfs@1.0.0",
+  "source": "manual",
+  "textHash": "sha256:1ac3b6da9468292ab548e12be6ce6739385bd6892c5f07eae4e2168505aef3b7"
+}

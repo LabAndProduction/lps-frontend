@@ -1,0 +1,113 @@
+<p>Calibrating a pH meter means adjusting the instrument against solutions whose pH is known in advance. First the electrode goes into a buffer near pH 7, then into pH 4 or pH 10, depending on your samples. The meter stores two numbers: the zero offset and the electrode slope. A slope of 95-102 % of theoretical means the electrode is in good shape.</p>
+<p>The whole job takes 10-15 minutes. Below: the two- and three-point procedure, a buffer table by temperature, how to calculate the slope by hand, and troubleshooting for when the meter refuses to calibrate.</p>
+
+<h2>What calibration actually adjusts</h2>
+<p>An electrode doesn't output pH — it outputs a voltage in millivolts. An ideal electrode at 25 °C reads 0 mV in a pH 7 solution and shifts by 59.16 mV per pH unit. A real one differs: the glass ages, the electrolyte depletes, the junction gets fouled.</p>
+<ul>
+<li><strong>Zero offset</strong> — the millivolts the electrode reads at pH 7. The first point corrects this.</li>
+<li><strong>Slope (or span)</strong> — how many millivolts the signal changes per pH unit. The second point determines this.</li>
+</ul>
+<p>That's why a single-buffer calibration doesn't really test the electrode. It just shifts the line up or down while the meter keeps using its old or theoretical slope. At least two points are needed for accurate work.</p>
+
+<h2>Which buffers to choose</h2>
+<p>One rule: your buffer values should bracket the pH of your samples. Second condition: no more than 3-4 pH units between adjacent buffers.</p>
+<table>
+<thead><tr><th>What you're measuring</th><th>Expected pH</th><th>Calibration points</th></tr></thead>
+<tbody>
+<tr><td>Juices, wine, vinegar marinades</td><td>3-4</td><td>7.00, 4.01, and 1.68 or 2.00</td></tr>
+<tr><td>Dairy products, beer, soil extract</td><td>4-7</td><td>7.00 and 4.01</td></tr>
+<tr><td>Drinking water</td><td>6.5-8.5</td><td>7.00 and 10.01; three points if some samples are below 7</td></tr>
+<tr><td>Detergents and alkaline solutions</td><td>8-10</td><td>7.00 and 10.01</td></tr>
+<tr><td>Wastewater, samples of varying pH</td><td>4-10</td><td>4.01, 7.00, and 10.01</td></tr>
+</tbody>
+</table>
+<p>Buffer sets vary: 4.01 / 7.00 / 10.01 or 4.01 / 6.86 / 9.18. Both are valid, but the meter needs to know which set you're using. If the menu is set to one set while your beaker holds another, auto-recognition may misread it or throw an error.</p>
+<p>For the first two points, a <a href="/en/tehnicheskiy-bufernyy-rastvor-ph-7-mett51350006/">technical pH 7.00 buffer</a> and a <a href="/en/bufernyy-rastvor-ph-4-01-mett51350004/">pH 4.01 buffer in a 250 ml bottle</a> will do. Both are accurate to ±0.02 pH at 25 °C.</p>
+
+<h2>Buffer temperature — Why 7.00 isn't always 7.00</h2>
+<p>The number on the bottle holds at 25 °C. At any other temperature a buffer has a different pH, and that's not a defect. Alkaline solutions shift the most.</p>
+<table>
+<thead><tr><th>Temperature, °C</th><th>Buffer 4.01</th><th>Buffer 7.01</th><th>Buffer 10.01</th></tr></thead>
+<tbody>
+<tr><td>15</td><td>4.00</td><td>7.04</td><td>10.12</td></tr>
+<tr><td>20</td><td>4.00</td><td>7.03</td><td>10.06</td></tr>
+<tr><td>25</td><td>4.01</td><td>7.01</td><td>10.01</td></tr>
+<tr><td>30</td><td>4.02</td><td>7.00</td><td>9.96</td></tr>
+<tr><td>35</td><td>4.03</td><td>6.99</td><td>9.92</td></tr>
+</tbody>
+</table>
+<p>These figures are for Milwaukee buffers. Other manufacturers may differ by a few hundredths, so use the table printed on your own bottle. A meter with a temperature sensor will apply the right value automatically. On a basic model, you enter or set it manually.</p>
+<p>It's especially noticeable in summer. With the room at 35 °C, if the meter is set to 10.01, that point is already off by 0.09 pH. And don't take a buffer straight from the fridge to the electrode: let it warm up to room temperature first.</p>
+
+<h2>Two-point pH meter calibration — Step by step</h2>
+<ol>
+<li>Inspect the electrode. The glass bulb should be intact and moist, with no bubble trapped inside. If it's a refillable electrode, open the fill hole and check the electrolyte level.</li>
+<li>Pour the buffers into small clean beakers, 30-50 ml each. Use fresh portions: never measure straight from the bottle.</li>
+<li>Turn on the meter and check the buffer set in the menu.</li>
+<li>Rinse the electrode with distilled water and blot it with a soft tissue. Don't rub: static charge will make the readings drift.</li>
+<li>Place the electrode and temperature sensor in the pH 7 buffer. The bulb and junction must be fully submerged. Stir gently and wait for the digits to settle.</li>
+<li>Confirm the first point.</li>
+<li>Rinse and blot the electrode again, move it to the pH 4 or pH 10 buffer, and confirm the second point.</li>
+<li>Log the date, temperature, buffer lot numbers, zero offset, and slope.</li>
+<li>Check yourself: measure a fresh portion of one buffer as if it were a sample. A difference over 0.05 pH means redo it.</li>
+</ol>
+<p>Discard the used portions. Never pour them back into the bottle.</p>
+
+<h2>Three-point pH meter calibration — When you need it</h2>
+<p>Add a third point if your samples span both acidic and alkaline ranges. Start with pH 7 as usual. After that, follow the manual: some meters ask for 4.01 next, others accept buffers in any order.</p>
+<p>Many meters fit a piecewise line through three points: one slope between 4 and 7, another between 7 and 10. Others fit a single averaged straight line. You can tell from the calibration report: either two slopes or one. If all your samples fall between 4 and 7, the third buffer won't add accuracy.</p>
+
+<h2>Milwaukee pH meter calibration — Buttons or screws</h2>
+<p>Portable meters from this brand come in two styles. Take a look at the front panel.</p>
+<ul>
+<li><strong>Two small screws.</strong> That's the MW101. Put the electrode in buffer 7.01 and turn the OFFSET (pH 7) screw with a screwdriver until the display matches the value for your temperature. Then use buffer 4.01 or 10.01 and turn the SLOPE (pH 4/10) screw. Before that, set the solution temperature with the dial.</li>
+<li><strong>A CAL button.</strong> That's the MW102. After you press it, the display flashes "pH 7.01" and shows an hourglass. When it stops, confirm the point with CFM and move on to the second buffer.</li>
+</ul>
+<p>Note the 7.01: on many brands this buffer is 7.00. The difference is small, but for precision work use the solutions the meter was designed for.</p>
+
+<h2>How to calculate the slope by hand</h2>
+<p>If your meter displays millivolts, you can easily verify the slope yourself.</p>
+<p><strong>S = (E1 - E2) / (pH1 - pH2)</strong></p>
+<p>Example at 25 °C. In pH 7.00 buffer the electrode reads -8 mV, in pH 4.01 it reads +164 mV.</p>
+<p>S = (164 - (-8)) / (4.01 - 7.00) = 172 / (-2.99) = -57.5 mV per pH unit. As an absolute value that's 57.5 / 59.16 · 100 = 97.2 %. The electrode is in good shape.</p>
+<p>Now a sample reads +60 mV. Its pH = 7.00 - (60 + 8) / 57.5 = 5.82. That's exactly how the meter does it.</p>
+<table>
+<thead><tr><th>What you see</th><th>Likely cause</th><th>What to do</th></tr></thead>
+<tbody>
+<tr><td>Slope below 95 %</td><td>Stale buffer, fouled or dried-out membrane</td><td>Repeat with fresh buffers, then clean the electrode</td></tr>
+<tr><td>Slope above 102 %</td><td>One buffer is spoiled or mixed up</td><td>Check the bottles, expiry dates, and menu setting</td></tr>
+<tr><td>Zero offset over 30 mV</td><td>Reference electrolyte is contaminated or diluted</td><td>Replace the electrolyte if the electrode is refillable</td></tr>
+<tr><td>Nearly the same reading in both buffers</td><td>Crack in the glass or a broken cable</td><td>Inspect the bulb, check the connector, replace the electrode</td></tr>
+<tr><td>Readings drift for a long time</td><td>Dry membrane, clogged junction</td><td>Soak the electrode in storage solution</td></tr>
+</tbody>
+</table>
+<p>Many slope problems come from storing the electrode in distilled water or without its cap. The right solution and revival procedure depend on the electrode type, so it's worth knowing ahead of time <a href="/en/blog/kak-hranit-ph-elektrod/">how to store a pH electrode</a> between shifts.</p>
+
+<h2>Error example — A stale pH 10 buffer</h2>
+<p>Alkaline buffer absorbs carbon dioxide from the air and its pH drops. Say a bottle has been left open a long time and now holds 9.90 instead of 10.01. The meter doesn't know and assumes it's 10.01.</p>
+<p>The true gap between points is 2.90 units, but the meter records 3.01. The resulting slope is 96.3 % of the real one: the number looks fine. Yet a pH 9.00 sample will read 7 + 2.00 · 3.01 / 2.90 = 9.08. There's an error, and the calibration still "passed." That's why you write the opening date on the bottle, and why pH 10 buffer gets replaced more often than the rest.</p>
+
+<h2>What to check during the day</h2>
+<p>A morning calibration doesn't guarantee the meter reads the same in the evening. The electrode may have dried out between samples or picked up protein and fat. You don't have to repeat the full procedure, though — a quick check is enough:</p>
+<ul>
+<li>every 10-20 samples, measure the buffer closest to your samples;</li>
+<li>if it's off by 0.05 pH or less, keep going;</li>
+<li>if it's more, rinse the electrode, take a fresh portion, and try again;</li>
+<li>if that doesn't help, recalibrate and re-measure the samples run since the last successful check.</li>
+</ul>
+<p>Your method may specify its own frequency and tolerance — follow those. The main thing is to log the check: otherwise, a week later you won't know which results you can trust.</p>
+
+<h2>Frequently asked questions</h2>
+<h3>How often should I calibrate a pH meter?</h3>
+<p>For daily work, once a day before the first sample. For occasional measurements, before every batch. Also recalibrate after replacing or cleaning the electrode. If your method calls for a different interval, follow it.</p>
+<h3>Can I reuse buffer?</h3>
+<p>One portion can serve several electrodes for an hour or two, provided each is rinsed. The next day, use a fresh portion.</p>
+<h3>Which buffer do I start with?</h3>
+<p>The neutral one, around pH 7. That's where the meter determines the zero offset. Then comes the acidic or alkaline buffer.</p>
+<h3>Why does my sample read strangely after calibration?</h3>
+<p>Check whether its pH falls between your buffers. Then check temperature: samples and buffers should be measured at similar temperatures. In very pure water, readings are naturally unstable because there are few ions.</p>
+<h3>Does the temperature sensor eliminate the difference completely?</h3>
+<p>No. It corrects the electrode slope. But the pH of the sample itself also depends on temperature, and the meter doesn't recalculate for that. That's why the temperature is recorded alongside the result.</p>
+
+<h2>What to do next</h2>
+<p>Open your logbook and look at the slope over recent weeks. If it's steadily dropping from 98 to 93 %, the electrode is aging and you'd better plan for a replacement ahead of time. For benchtop meters with a BNC connector, consider the <a href="/en/sentix-41-rn-elektrod-103635/">SenTix 41 combination electrode</a> with a built-in temperature sensor — and confirm compatibility with your model before ordering.</p>
