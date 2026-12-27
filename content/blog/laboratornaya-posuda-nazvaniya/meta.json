@@ -1,0 +1,39 @@
+{
+  "author": "lab-production-solutions",
+  "bodyFormat": "html",
+  "category": "laboratornaya-posuda",
+  "coverImage": "/seoagent-blog/laboratornaya-posuda-nazvaniya/c06be31058db64c9.webp",
+  "defaultLocale": "ru",
+  "features": [
+    "local-assets"
+  ],
+  "focusKeyword": "лабораторная посуда",
+  "focusKeywords": [
+    "лабораторная посуда названия и назначение",
+    "лабораторная посуда названия",
+    "лабораторная посуда и их названия",
+    "лабораторная посуда для химической лаборатории названия и предназначение",
+    "виды лабораторной посуды",
+    "химическая посуда названия",
+    "мерная посуда"
+  ],
+  "locales": {
+    "en": {
+      "body": "body.en.html",
+      "excerpt": "Laboratory glassware: names and uses in one table. What measures volume, what heats and calcines, what filters, and how to tell look-alikes apart.",
+      "metaTitle": "Laboratory Glassware — Names and Uses in One Table",
+      "title": "Laboratory Glassware — Names, Uses, and a Reference Table"
+    },
+    "ru": {
+      "body": "body.ru.html",
+      "excerpt": "Лабораторная посуда: названия и назначение в одной таблице. Чем отмеряют объём, в чём греют и прокаливают, чем фильтруют и как не перепутать похожее.",
+      "metaTitle": "Лабораторная посуда - Названия и назначение в таблице",
+      "title": "Лабораторная посуда - Названия, назначение и таблица с описанием"
+    }
+  },
+  "modifiedAt": "2026-12-27T12:02:14.587Z",
+  "publishedAt": "2026-12-27T12:02:14.587Z",
+  "schema": "seoagent.blog/v1",
+  "slug": "laboratornaya-posuda-nazvaniya",
+  "status": "published"
+}

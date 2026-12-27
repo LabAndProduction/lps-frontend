@@ -1,0 +1,17 @@
+{
+  "assets": [
+    "public/seoagent-blog/laboratornaya-posuda-nazvaniya/c06be31058db64c9.webp"
+  ],
+  "contentHash": "sha256:077a28099b57e31fb865d27fee2b3cbe478ddfe0fca899b4c3daa88c238c7dd0",
+  "deliveredRef": "laboratornaya-posuda-nazvaniya",
+  "firstDeliveredAt": "2026-12-27T12:02:14.587Z",
+  "generatedAt": "2026-12-27T12:02:14.587Z",
+  "id": "72ddecd4-018a-4aa5-af61-2f06ebfb4cfa",
+  "modifiedAt": "2026-12-27T12:02:14.587Z",
+  "planId": "cecdef3d-69b8-4847-a61d-9474e78cb288",
+  "revisionCount": 0,
+  "schema": "seoagent.blog/v1",
+  "serializer": "blogfs@1.0.0",
+  "source": "manual",
+  "textHash": "sha256:81858a59b9d54f048a3a304edeb35fd8b26f2a3d3e80bb814f202a6fc8a2c596"
+}
