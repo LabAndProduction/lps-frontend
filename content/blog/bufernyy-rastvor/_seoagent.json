@@ -1,0 +1,17 @@
+{
+  "assets": [
+    "public/seoagent-blog/bufernyy-rastvor/0ceeb3a40e001ae5.webp"
+  ],
+  "contentHash": "sha256:f02b5dab9836fcfd89088dcaaaca31f1c53afb4309de2092c32802b21409fc98",
+  "deliveredRef": "bufernyy-rastvor",
+  "firstDeliveredAt": "2026-12-28T07:40:19.752Z",
+  "generatedAt": "2026-12-28T07:40:19.752Z",
+  "id": "f6933284-af61-4ca5-95c0-9a95eaf42aca",
+  "modifiedAt": "2026-12-28T07:40:19.752Z",
+  "planId": "d090cf2b-7f1f-4b5c-8ff6-043e1982e5b3",
+  "revisionCount": 0,
+  "schema": "seoagent.blog/v1",
+  "serializer": "blogfs@1.0.0",
+  "source": "manual",
+  "textHash": "sha256:53a74576f915bf29c4d4a9e9fcc317f4687aecd1596dc02e69d587182103fc57"
+}

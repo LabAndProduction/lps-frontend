@@ -1,0 +1,106 @@
+<p>A buffer solution is a solution that barely changes its pH when a little acid or base is added. It usually consists of a weak acid and its salt, for example acetic acid and sodium acetate. The acid neutralizes added base, and the salt neutralizes added acid. Such solutions are used to calibrate pH meters, and they serve as the medium for titrations, chromatography, and biochemical reactions.</p>
+<p>Next we'll look at how buffering works using real numbers, learn how to calculate pH and the amount of salt, and then prepare three solutions for checking an instrument plus two working buffers.</p>
+
+<h2>How a Buffer Solution Works: Comparison with Water</h2>
+<p>Take 100 mL of water and 100 mL of acetate buffer. The buffer contains 5 mmol each of acetic acid and acetate, with a pH of 4.76. Add 1 mL of 1 mol/L hydrochloric acid, that is, 1 mmol, to each beaker.</p>
+<ul>
+<li><strong>In water</strong> there is nothing to bind the acid. The hydrogen ion concentration climbs to about 0.01 mol/L, and the pH drops from 7 to 2.</li>
+<li><strong>In the buffer</strong> the acid converts 1 mmol of acetate into acetic acid. That leaves 4 mmol of acetate and 6 mmol of acid. pH = 4.76 + lg(4 / 6) = 4.58.</li>
+</ul>
+<p>The same addition shifted the pH of water by 5 units but the buffer by only 0.18. Still, the protection isn't unlimited. After 5 mmol of acid the acetate is used up, and beyond that the pH falls as sharply as in water. The more acid and salt the solution contains, the higher its buffer capacity, meaning the more added acid or base it can withstand.</p>
+
+<h2>How to Calculate the pH of a Buffer</h2>
+<p>For the "weak acid and its salt" pair, the Henderson–Hasselbalch equation applies:</p>
+<p><strong>pH = pKa + lg([salt] / [acid])</strong></p>
+<p>pKa is a measure of the acid's strength; look it up in a reference table. If salt and acid are equal, the logarithm is zero and the pH equals pKa. If there is 10 times more salt, the pH is one unit higher. If there is 10 times less, it's one unit lower. Hence a simple rule: a buffer works within pKa ± 1.</p>
+<table>
+<thead><tr><th>Buffer pair</th><th>pKa at 25 °C</th><th>Working pH range</th><th>Typical uses</th></tr></thead>
+<tbody>
+<tr><td>Acetic acid and acetate</td><td>4.76</td><td>3.8–5.8</td><td>Photometry, enzymes, mobile phase in chromatography</td></tr>
+<tr><td>Dihydrogen phosphate and hydrogen phosphate</td><td>7.20</td><td>6.2–8.2</td><td>Biological samples, chromatography</td></tr>
+<tr><td>Tris and its hydrochloride</td><td>8.06</td><td>7.1–9.1</td><td>Work with proteins and DNA</td></tr>
+<tr><td>Ammonium and ammonia</td><td>9.25</td><td>8.3–10.3</td><td>Titration of calcium and magnesium</td></tr>
+</tbody>
+</table>
+<p>In a real solution ions interfere with one another, so the measured pH differs from the calculated one by tenths. For a 0.1 mol/L phosphate buffer the gap can reach 0.3–0.4 units. The calculation tells you what to weigh out; the exact value is confirmed with an instrument.</p>
+
+<h2>Worked Example: 1 L of Acetate Buffer at pH 5.0</h2>
+<p>We want a total concentration of 0.1 mol/L, so acid and acetate together must total 0.1 mol.</p>
+<ol>
+<li>Find the salt-to-acid ratio: 105.0 - 4.76 = 100.24 = 1.74.</li>
+<li>Acetate fraction: 1.74 / (1 + 1.74) = 0.635. That gives 0.0635 mol of acetate and 0.0365 mol of acid.</li>
+<li>Mass of sodium acetate trihydrate: 0.0635 · 136.08 = 8.64 g.</li>
+<li>Mass of acetic acid: 0.0365 · 60.05 = 2.19 g. For glacial acid with a density of 1.05 g/mL, that's 2.1 mL.</li>
+</ol>
+<p>Check the formula of the salt on the label. Anhydrous sodium acetate weighs 82.03 g/mol, so you'd need 5.21 g. If you weigh out the trihydrate using a calculation meant for the anhydrous salt, you'll end up with 40 % less acetate.</p>
+<p>Glacial acetic acid burns skin and has a sharp smell. Measure it under a fume hood in gloves and safety glasses, and pour it into water, not the other way around. When you need to dilute a strong solution down to a weaker one, a <a href="/en/kalkulyatory/razbavlenie-rastvorov/">dilution calculator</a> is a handy way to double-check yourself.</p>
+
+<h2>How to Pick the Right Buffer for Your Task</h2>
+<p>When a protocol specifies only the pH, you have to choose the composition yourself. Work through four conditions in order.</p>
+<ol>
+<li><strong>pKa close to the target pH.</strong> For pH 7.4, phosphate with its 7.20 fits; acetate with 4.76 does not.</li>
+<li><strong>The salt doesn't interfere with the reaction.</strong> Phosphate precipitates calcium, while Tris and ammonia bind copper.</li>
+<li><strong>There's enough reserve.</strong> If the reaction releases 2 mmol of acid, the solution should contain at least 20 mmol of the buffer pair, with acid and salt in equal amounts. Then the pH shifts by less than 0.2.</li>
+<li><strong>The instrument tolerates it.</strong> For a UV detector, use salts that are transparent in the ultraviolet; for mass spectrometry, use volatile ones such as ammonium formate or acetate.</li>
+</ol>
+<p>If two options fit, go with the one your lab already uses. Fewer different reagents means less confusion.</p>
+
+<h2>Buffer Solutions for pH Meters: Three Recipes</h2>
+<p>These formulations give a known pH at 25 °C. Amounts are per 1 L.</p>
+<table>
+<thead><tr><th>pH at 25 °C</th><th>What to weigh out</th><th>Salt preparation</th></tr></thead>
+<tbody>
+<tr><td>4.01</td><td>10.12 g potassium hydrogen phthalate</td><td>Dry at 110–120 °C for 2 hours</td></tr>
+<tr><td>6.86</td><td>3.39 g KH2PO4 and 3.53 g anhydrous Na2HPO4</td><td>Dry at 110–120 °C for 2 hours</td></tr>
+<tr><td>9.18</td><td>3.80 g borax Na2B4O7·10H2O</td><td>Do not dry: it loses water and the weight becomes wrong</td></tr>
+</tbody>
+</table>
+<ol>
+<li>Use distilled water. For the pH 6.86 and 9.18 solutions, boil it and let it cool covered: this drives off carbon dioxide.</li>
+<li>Cool the dried salt in a desiccator and weigh it on an analytical balance.</li>
+<li>Dissolve the weighed portion in a beaker with about 500 mL of water.</li>
+<li>Transfer to a 1 L volumetric flask, rinse the beaker three times, and add the rinsings to the flask.</li>
+<li>At 20–25 °C, bring to the mark, stopper, and invert 10–15 times.</li>
+<li>Pour into a tightly sealed bottle and label it with the composition, pH, temperature, and date.</li>
+</ol>
+<p>Such solutions are fine for teaching and in-house checks. If the result goes into a report, use a certified buffer with a certificate of analysis: it states the tolerance and shelf life. The LPS catalog offers a <a href="/en/bufernyy-rastvor-nist-din-ph-6-865-mett51350054/">pH 6.865 buffer</a>, along with solutions at pH 4.01, 7.00, 9.21, and 10.00.</p>
+
+<h2>Working Phosphate Buffer at pH 7.4</h2>
+<p>This is one of the most frequent requests in medical and biochemical labs. For 1 L at a phosphate concentration of 0.1 mol/L you need:</p>
+<ul>
+<li>77.4 mmol sodium hydrogen phosphate: 10.99 g anhydrous Na2HPO4;</li>
+<li>22.6 mmol sodium dihydrogen phosphate: 2.71 g anhydrous NaH2PO4 or 3.53 g of the dihydrate.</li>
+</ul>
+<p>Dissolve the salts in about 900 mL of water, measure the pH, and bring to the mark. If the pH is below target, add a few drops of sodium hydroxide solution; if above, phosphoric acid. Add acid or base in small amounts and wait for the reading to stabilize.</p>
+<p>Don't confuse this solution with PBS. PBS contains less phosphate but includes sodium and potassium chlorides so cells don't burst from the osmotic difference. One does not replace the other.</p>
+
+<h2>What Ruins a Buffer</h2>
+<table>
+<thead><tr><th>Mistake</th><th>What you get</th><th>Correct approach</th></tr></thead>
+<tbody>
+<tr><td>Adjusted Tris at 25 °C but work in the cold at 4 °C</td><td>pH rises by 0.028 per degree below: instead of 7.4 you get about 8.0</td><td>Adjust the pH at the temperature where the solution will be used</td></tr>
+<tr><td>Diluted the buffer 10-fold</td><td>pH shifts slightly, but the acid and base reserve drops 10-fold</td><td>Measure the pH again after dilution</td></tr>
+<tr><td>Chose a pair with a distant pKa</td><td>The solution reads at the right pH but doesn't hold it</td><td>Pick a pair whose pKa differs by no more than 1</td></tr>
+<tr><td>Left an alkaline buffer open</td><td>Carbon dioxide from the air lowers the pH</td><td>Seal it right away and store it in a full bottle</td></tr>
+<tr><td>Mixed phosphate with calcium salts</td><td>Calcium phosphate precipitates</td><td>Use a different buffer for calcium-containing samples</td></tr>
+</tbody>
+</table>
+
+<h2>How Long to Store It</h2>
+<p>DIY solutions for checking pH meters keep for about a month in a tightly sealed container, in the dark, at no more than 25 °C. Ammonia buffer at pH 10 lasts up to two months in a plastic bottle: ammonia escapes from an open vessel. Phosphate and acetate solutions attract microorganisms, so without a preservative keep them in the fridge and make them in small batches.</p>
+<p>Cloudiness, flakes, a film, or spots of mold mean one thing: discard the solution and wash the bottle. You can't filter and reuse it, the composition has already changed. Write the opening date and shelf life right on the bottle; a consistent <a href="/en/blog/markirovka-rastvorov-v-laboratorii/">lab solution labeling system</a> helps here.</p>
+
+<h2>Frequently Asked Questions</h2>
+<h3>Is a buffer solution an acid or a base?</h3>
+<p>It can be either. Acetate buffer is acidic, phosphate is close to neutral, and ammonia buffer is alkaline. It's not the pH value that makes it a buffer but its ability to hold that value.</p>
+<h3>Why do you need a buffer solution in titration?</h3>
+<p>Some reactions only proceed at a certain pH. For example, magnesium is titrated with EDTA at pH 10. The reaction releases hydrogen ions, and without a buffer the solution would quickly turn more acidic.</p>
+<h3>Can you make a buffer from just an acid and a base?</h3>
+<p>Yes, if the acid is weak. The base converts part of the acid into its salt, and the required pair forms on its own. For example, adding 50 mmol of sodium hydroxide to 100 mmol of acetic acid gives a mixture with a pH of about 4.8.</p>
+<h3>Why can't you make a buffer from hydrochloric acid and sodium chloride?</h3>
+<p>Hydrochloric acid is strong and fully dissociates into ions. Chloride doesn't bind hydrogen ions, so there's nothing to neutralize added acid.</p>
+<h3>What concentration should a buffer be?</h3>
+<p>Most often 0.02–0.1 mol/L. For chromatography, 10–50 mmol/L is typical so the salt doesn't precipitate when mixed with an organic solvent. The exact value is given in the method.</p>
+
+<h2>What to Do Next</h2>
+<p>Determine the pH you need, pick a pair with a close pKa from the first table, and calculate the amounts to weigh out using the example. Make your first batch at 100 mL: a calculation error is cheaper to catch on a small volume. Salts, ready-made buffers, and standards are collected in the <a href="/en/categories/126-reaktivy-standarty/">reagents and standards</a> section.</p>

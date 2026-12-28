@@ -1,0 +1,39 @@
+{
+  "author": "lab-production-solutions",
+  "bodyFormat": "html",
+  "category": "rastvory-i-raschety",
+  "coverImage": "/seoagent-blog/bufernyy-rastvor/0ceeb3a40e001ae5.webp",
+  "defaultLocale": "ru",
+  "features": [
+    "local-assets"
+  ],
+  "focusKeyword": "буферный раствор",
+  "focusKeywords": [
+    "буферный раствор",
+    "буферный раствор это",
+    "буферный раствор для ph метра",
+    "буферный раствор для чего",
+    "приготовление буферного раствора",
+    "фосфатный буфер ph 7,4",
+    "расчет ph буферного раствора"
+  ],
+  "locales": {
+    "en": {
+      "body": "body.en.html",
+      "excerpt": "Buffer solutions in plain terms: why they hold pH steady, how to calculate the amounts to weigh out, three recipes for pH meters, phosphate buffer 7.4, common mistakes, and shelf life.",
+      "metaTitle": "Buffer Solution: What It Is, pH Calculation, and Preparation",
+      "title": "Buffer Solution: What It Is, How It Works, and How to Prepare One"
+    },
+    "ru": {
+      "body": "body.ru.html",
+      "excerpt": "Буферный раствор простыми словами: почему он держит pH, как рассчитать навески, три рецепта для pH-метра, фосфатный буфер 7,4, ошибки и срок хранения.",
+      "metaTitle": "Буферный раствор - Что это, расчёт pH и приготовление",
+      "title": "Буферный раствор - Что это, как действует и как приготовить"
+    }
+  },
+  "modifiedAt": "2026-12-28T07:40:19.752Z",
+  "publishedAt": "2026-12-28T07:40:19.752Z",
+  "schema": "seoagent.blog/v1",
+  "slug": "bufernyy-rastvor",
+  "status": "published"
+}
