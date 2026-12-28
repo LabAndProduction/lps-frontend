@@ -1,0 +1,17 @@
+{
+  "assets": [
+    "public/seoagent-blog/deionizirovannaya-voda/7b5f3e4f7fe068e3.webp"
+  ],
+  "contentHash": "sha256:bb30e2b7b837fbd0abb9785a9ab3ec97627a5eb53f2725ba43a21984f54c1695",
+  "deliveredRef": "deionizirovannaya-voda",
+  "firstDeliveredAt": "2026-12-28T14:18:39.661Z",
+  "generatedAt": "2026-12-28T14:18:39.661Z",
+  "id": "a2f6a1f0-5755-47c4-94da-ea3cdc956dc9",
+  "modifiedAt": "2026-12-28T14:18:39.661Z",
+  "planId": "759755d8-ef71-4ace-a3d9-ff68fb9c6b0b",
+  "revisionCount": 0,
+  "schema": "seoagent.blog/v1",
+  "serializer": "blogfs@1.0.0",
+  "source": "manual",
+  "textHash": "sha256:3ce9008ca9e0ccec48f9f4c6dd728eb11cb9b173e415122ec505e1177d137565"
+}

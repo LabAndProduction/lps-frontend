@@ -1,0 +1,39 @@
+{
+  "author": "lab-production-solutions",
+  "bodyFormat": "html",
+  "category": "ochistka-vody",
+  "coverImage": "/seoagent-blog/deionizirovannaya-voda/7b5f3e4f7fe068e3.webp",
+  "defaultLocale": "ru",
+  "features": [
+    "local-assets"
+  ],
+  "focusKeyword": "деионизированная и дистиллированная вода",
+  "focusKeywords": [
+    "деионизированная и дистиллированная вода разница",
+    "дистиллированная вода и деионизированная",
+    "дистиллированная вода и деионизированная вода разница",
+    "вода деионизированная и дистиллированная разница",
+    "деионизированная вода что это",
+    "вода для лаборатории",
+    "сверхчистая вода тип 1"
+  ],
+  "locales": {
+    "en": {
+      "body": "body.en.html",
+      "excerpt": "Deionized and distilled water: how they differ in purity and production, how to check quality, and which to use for titration, AAS, and HPLC.",
+      "metaTitle": "Deionized vs. Distilled Water: What's the Difference",
+      "title": "Deionized vs. Distilled Water: The Difference and Which to Use for Analysis"
+    },
+    "ru": {
+      "body": "body.ru.html",
+      "excerpt": "Деионизированная и дистиллированная вода: в чём разница по чистоте и способу получения, как проверить качество и какую брать для титрования, ААС и ВЭЖХ.",
+      "metaTitle": "Деионизированная и дистиллированная вода - В чём разница",
+      "title": "Деионизированная и дистиллированная вода - Разница и что брать для анализа"
+    }
+  },
+  "modifiedAt": "2026-12-28T14:18:39.661Z",
+  "publishedAt": "2026-12-28T14:18:39.661Z",
+  "schema": "seoagent.blog/v1",
+  "slug": "deionizirovannaya-voda",
+  "status": "published"
+}
