@@ -1,0 +1,39 @@
+{
+  "author": "lab-production-solutions",
+  "bodyFormat": "html",
+  "category": "standarty-i-reaktivy",
+  "coverImage": "/seoagent-blog/kislotno-osnovnye-indikatory/822a9402858dc734.webp",
+  "defaultLocale": "ru",
+  "features": [
+    "local-assets"
+  ],
+  "focusKeyword": "кислотно-основные индикаторы",
+  "focusKeywords": [
+    "кислотно-основные индикаторы",
+    "индикаторы кислотно основные",
+    "кислотно основные индикаторы это",
+    "кислотно основные индикаторы таблица",
+    "фенолфталеин интервал перехода",
+    "метиловый оранжевый цвет в кислоте",
+    "индикатор для титрования"
+  ],
+  "locales": {
+    "en": {
+      "body": "body.en.html",
+      "excerpt": "Acid-base indicators: color chart and pH ranges, how to choose between phenolphthalein and methyl orange for titration, recipes, and calculating the error from choosing the wrong one.",
+      "metaTitle": "Acid-Base Indicators: Color Chart and How to Choose",
+      "title": "Acid-Base Indicators: Color Chart and How to Choose One for Titration"
+    },
+    "ru": {
+      "body": "body.ru.html",
+      "excerpt": "Кислотно-основные индикаторы: таблица цветов и интервалов pH, как выбрать фенолфталеин или метилоранж для титрования, рецепты и расчёт ошибки выбора.",
+      "metaTitle": "Кислотно-основные индикаторы - Таблица цветов и выбор",
+      "title": "Кислотно-основные индикаторы - Таблица цветов и как выбрать для титрования"
+    }
+  },
+  "modifiedAt": "2026-12-29T14:46:37.321Z",
+  "publishedAt": "2026-12-29T14:46:37.321Z",
+  "schema": "seoagent.blog/v1",
+  "slug": "kislotno-osnovnye-indikatory",
+  "status": "published"
+}

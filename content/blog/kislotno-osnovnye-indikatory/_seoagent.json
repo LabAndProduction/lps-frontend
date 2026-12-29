@@ -1,0 +1,17 @@
+{
+  "assets": [
+    "public/seoagent-blog/kislotno-osnovnye-indikatory/822a9402858dc734.webp"
+  ],
+  "contentHash": "sha256:149f5d7098764190a0bdc56a55bf437db4465c930c5f323e38b3da6f5f1b902c",
+  "deliveredRef": "kislotno-osnovnye-indikatory",
+  "firstDeliveredAt": "2026-12-29T14:46:37.321Z",
+  "generatedAt": "2026-12-29T14:46:37.321Z",
+  "id": "e53a2fca-84d3-472d-a924-3d5778119130",
+  "modifiedAt": "2026-12-29T14:46:37.321Z",
+  "planId": "f6e5aeb4-49b9-464e-bc95-0367f3823290",
+  "revisionCount": 0,
+  "schema": "seoagent.blog/v1",
+  "serializer": "blogfs@1.0.0",
+  "source": "manual",
+  "textHash": "sha256:840b513f3ea47122099544a6406ac989f6332eb8e1e4836d12ad2501976992d1"
+}
