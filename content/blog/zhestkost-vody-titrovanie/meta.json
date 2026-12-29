@@ -1,0 +1,39 @@
+{
+  "author": "lab-production-solutions",
+  "bodyFormat": "html",
+  "category": "rastvory-i-raschety",
+  "coverImage": "/seoagent-blog/zhestkost-vody-titrovanie/9d380f2ea28f5852.webp",
+  "defaultLocale": "ru",
+  "features": [
+    "local-assets"
+  ],
+  "focusKeyword": "определение жёсткости воды титрованием",
+  "focusKeywords": [
+    "определение жесткости воды титрованием",
+    "определение жесткости воды титрованием трилоном б",
+    "определение общей жесткости воды титрованием",
+    "определение жёсткости воды титрованием",
+    "жесткость воды трилон б",
+    "расчет жесткости воды формула",
+    "шкала жесткости воды"
+  ],
+  "locales": {
+    "en": {
+      "body": "body.en.html",
+      "excerpt": "Water hardness determination by EDTA titration: reagents, step-by-step procedure, worked example with correction factor, hardness scale, and troubleshooting poor color transition.",
+      "metaTitle": "Water Hardness Determination by Titration — Procedure and Calculation",
+      "title": "Water Hardness — Determination by EDTA Titration and Calculation"
+    },
+    "ru": {
+      "body": "body.ru.html",
+      "excerpt": "Определение жёсткости воды титрованием трилоном Б: реактивы, ход анализа по шагам, пример расчёта с поправкой, шкала жёсткости и разбор плохого перехода.",
+      "metaTitle": "Определение жёсткости воды титрованием - Ход и расчёт",
+      "title": "Жёсткость воды - Определение титрованием трилоном Б и расчёт"
+    }
+  },
+  "modifiedAt": "2026-12-29T15:37:56.349Z",
+  "publishedAt": "2026-12-29T15:37:56.349Z",
+  "schema": "seoagent.blog/v1",
+  "slug": "zhestkost-vody-titrovanie",
+  "status": "published"
+}

@@ -1,0 +1,17 @@
+{
+  "assets": [
+    "public/seoagent-blog/zhestkost-vody-titrovanie/9d380f2ea28f5852.webp"
+  ],
+  "contentHash": "sha256:af73165e0f9360bbf3f06f8c2929881b76f8bd4fcf24765b43a654af8659d866",
+  "deliveredRef": "zhestkost-vody-titrovanie",
+  "firstDeliveredAt": "2026-12-29T15:37:56.349Z",
+  "generatedAt": "2026-12-29T15:37:56.349Z",
+  "id": "bb2c5412-abf3-4c9b-87ce-944568c42e66",
+  "modifiedAt": "2026-12-29T15:37:56.349Z",
+  "planId": "548f6b36-5e05-44d9-9519-ff91385a6112",
+  "revisionCount": 0,
+  "schema": "seoagent.blog/v1",
+  "serializer": "blogfs@1.0.0",
+  "source": "manual",
+  "textHash": "sha256:d6ef235e0affb0d39dba24dd30cdd34965c3842fce8185910c9a3dff5f0908b6"
+}
