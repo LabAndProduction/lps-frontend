@@ -1,0 +1,17 @@
+{
+  "assets": [
+    "public/seoagent-blog/apparat-soksleta/9b5547519a3c1c3b.webp"
+  ],
+  "contentHash": "sha256:39fdc443931616370405ed40466c21496222a1512c6b0670af005f8f33e11492",
+  "deliveredRef": "apparat-soksleta",
+  "firstDeliveredAt": "2026-12-30T08:56:05.309Z",
+  "generatedAt": "2026-12-30T08:56:05.309Z",
+  "id": "dc635fd4-7f84-448a-a3f6-f32e0e01eee0",
+  "modifiedAt": "2026-12-30T08:56:05.309Z",
+  "planId": "40bd80a1-1c0d-4335-8b26-6b28c6995e19",
+  "revisionCount": 0,
+  "schema": "seoagent.blog/v1",
+  "serializer": "blogfs@1.0.0",
+  "source": "manual",
+  "textHash": "sha256:94de7e864ee9d2d20675456c70c0f77a17eeab517176b35717c3d651a4318540"
+}

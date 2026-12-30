@@ -1,0 +1,39 @@
+{
+  "author": "lab-production-solutions",
+  "bodyFormat": "html",
+  "category": "probopodgotovka",
+  "coverImage": "/seoagent-blog/apparat-soksleta/9b5547519a3c1c3b.webp",
+  "defaultLocale": "ru",
+  "features": [
+    "local-assets"
+  ],
+  "focusKeyword": "аппарат Сокслета",
+  "focusKeywords": [
+    "аппарат сокслета",
+    "аппарат сокслета для определения жира",
+    "аппарат сокслета для чего",
+    "аппарат сокслета это",
+    "экстрактор сокслета",
+    "экстракция в аппарате сокслета",
+    "определение жира методом сокслета"
+  ],
+  "locales": {
+    "en": {
+      "body": "body.en.html",
+      "excerpt": "The Soxhlet apparatus: its design, the siphon principle, choosing a solvent, a step-by-step fat determination procedure, a sample calculation and the causes of inaccurate results.",
+      "metaTitle": "The Soxhlet Apparatus – How It Works and How to Determine Fat",
+      "title": "The Soxhlet Apparatus – How It Works and How to Determine Fat in a Sample"
+    },
+    "ru": {
+      "body": "body.ru.html",
+      "excerpt": "Аппарат Сокслета: устройство, принцип сифона, выбор растворителя, порядок определения жира по шагам, пример расчёта и причины неверного результата.",
+      "metaTitle": "Аппарат Сокслета - Как работает и как определить жир",
+      "title": "Аппарат Сокслета - Как работает и как определить жир в пробе"
+    }
+  },
+  "modifiedAt": "2026-12-30T08:56:05.309Z",
+  "publishedAt": "2026-12-30T08:56:05.309Z",
+  "schema": "seoagent.blog/v1",
+  "slug": "apparat-soksleta",
+  "status": "published"
+}
