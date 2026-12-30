@@ -1,0 +1,39 @@
+{
+  "author": "lab-production-solutions",
+  "bodyFormat": "html",
+  "category": "laboratornaya-posuda",
+  "coverImage": "/seoagent-blog/obratnyy-holodilnik/df50588fe912f07c.webp",
+  "defaultLocale": "ru",
+  "features": [
+    "local-assets"
+  ],
+  "focusKeyword": "обратный холодильник",
+  "focusKeywords": [
+    "обратный холодильник",
+    "обратный холодильник химия",
+    "обратный холодильник лабораторный",
+    "обратный холодильник как подключить",
+    "холодильник либиха",
+    "шариковый холодильник аллина",
+    "холодильник димрота"
+  ],
+  "locales": {
+    "en": {
+      "body": "body.en.html",
+      "excerpt": "Reflux condenser: how it differs from a straight condenser, when to choose Liebig, Allihn or Dimroth, how to connect the water, and how to tell that cooling is insufficient.",
+      "metaTitle": "Reflux Condenser: How It Differs from a Straight Condenser and How to Connect It",
+      "title": "Reflux Condenser: How It Differs from a Straight Condenser and How to Connect the Water"
+    },
+    "ru": {
+      "body": "body.ru.html",
+      "excerpt": "Обратный холодильник: чем отличается от прямого, когда брать Либиха, Аллина или Димрота, как подключить воду и понять, что охлаждения не хватает.",
+      "metaTitle": "Обратный холодильник - Отличие от прямого и подключение",
+      "title": "Обратный холодильник - Чем отличается от прямого и как подключить воду"
+    }
+  },
+  "modifiedAt": "2026-12-30T09:44:33.357Z",
+  "publishedAt": "2026-12-30T09:44:33.357Z",
+  "schema": "seoagent.blog/v1",
+  "slug": "obratnyy-holodilnik",
+  "status": "published"
+}

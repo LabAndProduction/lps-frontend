@@ -1,0 +1,17 @@
+{
+  "assets": [
+    "public/seoagent-blog/obratnyy-holodilnik/df50588fe912f07c.webp"
+  ],
+  "contentHash": "sha256:405837fc7e849a093745b17ed17a32ac7ee7793cbd2d29f80ad72468ab1ad515",
+  "deliveredRef": "obratnyy-holodilnik",
+  "firstDeliveredAt": "2026-12-30T09:44:33.357Z",
+  "generatedAt": "2026-12-30T09:44:33.357Z",
+  "id": "979d4628-502c-458e-a8a8-ea5427fd1dcc",
+  "modifiedAt": "2026-12-30T09:44:33.357Z",
+  "planId": "703725c5-0c06-4b2b-9213-d0dc6c28d7ce",
+  "revisionCount": 0,
+  "schema": "seoagent.blog/v1",
+  "serializer": "blogfs@1.0.0",
+  "source": "manual",
+  "textHash": "sha256:9f8fbeb8fdbba985092609c6cf18d2b7f398b1b9f9c76bda87f1a31584eea59d"
+}
