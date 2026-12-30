@@ -1,0 +1,38 @@
+{
+  "author": "lab-production-solutions",
+  "bodyFormat": "html",
+  "category": "osnashchenie-laboratorii",
+  "coverImage": "/seoagent-blog/termostat-i-sushilnyy-shkaf/b1cbcd41e826b0e5.webp",
+  "defaultLocale": "ru",
+  "features": [
+    "local-assets"
+  ],
+  "focusKeyword": "термостат и сушильный шкаф",
+  "focusKeywords": [
+    "термостат и сушильный шкаф",
+    "термостат и сушильный шкаф разница",
+    "термостат и сушильный шкаф в чем разница",
+    "сушильный шкаф лабораторный",
+    "термостат лабораторный",
+    "инкубатор и сушильный шкаф"
+  ],
+  "locales": {
+    "en": {
+      "body": "body.en.html",
+      "excerpt": "Thermostat or drying oven? We break down the differences in temperature, accuracy, and purpose. Compare two models, see whether one can replace the other, and learn what you should never heat.",
+      "metaTitle": "Thermostat vs. Drying Oven: What's the Difference and Which to Choose",
+      "title": "Thermostat vs. Drying Oven: What's the Difference and Which Does Your Lab Need?"
+    },
+    "ru": {
+      "body": "body.ru.html",
+      "excerpt": "Термостат и сушильный шкаф: в чём разница по температуре, точности и задачам. Сравнение двух моделей, можно ли заменить одно другим и что нельзя греть.",
+      "metaTitle": "Термостат и сушильный шкаф - Разница и выбор для лаборатории",
+      "title": "Термостат и сушильный шкаф - В чём разница и что нужно вашей лаборатории"
+    }
+  },
+  "modifiedAt": "2026-12-30T13:44:38.796Z",
+  "publishedAt": "2026-12-30T13:44:38.796Z",
+  "schema": "seoagent.blog/v1",
+  "slug": "termostat-i-sushilnyy-shkaf",
+  "status": "published"
+}

@@ -1,0 +1,17 @@
+{
+  "assets": [
+    "public/seoagent-blog/termostat-i-sushilnyy-shkaf/b1cbcd41e826b0e5.webp"
+  ],
+  "contentHash": "sha256:045873f099be0c3a78935b88a81e0373dcc86bedf7cde1220283c36d0f3c61e1",
+  "deliveredRef": "termostat-i-sushilnyy-shkaf",
+  "firstDeliveredAt": "2026-12-30T13:44:38.796Z",
+  "generatedAt": "2026-12-30T13:44:38.796Z",
+  "id": "4156ac69-9df0-425b-85c3-a4bb1fef90c6",
+  "modifiedAt": "2026-12-30T13:44:38.796Z",
+  "planId": "598b82a6-7fc4-45d5-9231-77e8730745c0",
+  "revisionCount": 0,
+  "schema": "seoagent.blog/v1",
+  "serializer": "blogfs@1.0.0",
+  "source": "manual",
+  "textHash": "sha256:b0fa29e3974742af026f1dc4687c4e52d1dc98de5f262951a9f3a1cfd3ab1a02"
+}
