@@ -1,0 +1,39 @@
+{
+  "author": "lab-production-solutions",
+  "bodyFormat": "html",
+  "category": "laboratornaya-posuda",
+  "coverImage": "/seoagent-blog/kolba-vyurtsa/110a60206a2a7c50.webp",
+  "defaultLocale": "ru",
+  "features": [
+    "local-assets"
+  ],
+  "focusKeyword": "колба Вюрца",
+  "focusKeywords": [
+    "колба вюрца",
+    "колба вюрца для чего",
+    "колба вюрца применение",
+    "колба вюрца это",
+    "установка для перегонки",
+    "насадка вюрца",
+    "колба кляйзена отличие"
+  ],
+  "locales": {
+    "en": {
+      "body": "body.en.html",
+      "excerpt": "Wurtz flask: what it's for, how it differs from a Claisen flask, step-by-step assembly of a distillation setup, and where the thermometer bulb should sit.",
+      "metaTitle": "Wurtz Flask — What It's Used For and How to Set Up a Distillation Apparatus",
+      "title": "Wurtz Flask — What It's Used For and How to Set Up a Distillation Apparatus"
+    },
+    "ru": {
+      "body": "body.ru.html",
+      "excerpt": "Колба Вюрца: для чего нужна, чем отличается от колбы Кляйзена, как собрать установку для перегонки по шагам и где должен стоять шарик термометра.",
+      "metaTitle": "Колба Вюрца - Для чего нужна и как собрать установку",
+      "title": "Колба Вюрца - Для чего нужна и как собрать установку для перегонки"
+    }
+  },
+  "modifiedAt": "2026-12-31T07:44:21.715Z",
+  "publishedAt": "2026-12-31T07:44:21.715Z",
+  "schema": "seoagent.blog/v1",
+  "slug": "kolba-vyurtsa",
+  "status": "published"
+}

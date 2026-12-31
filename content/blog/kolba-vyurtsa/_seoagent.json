@@ -1,0 +1,17 @@
+{
+  "assets": [
+    "public/seoagent-blog/kolba-vyurtsa/110a60206a2a7c50.webp"
+  ],
+  "contentHash": "sha256:7b95539747f9acb9e22f3095dbf0bd13a0847b4f13ab31142a2d1510c80e9c19",
+  "deliveredRef": "kolba-vyurtsa",
+  "firstDeliveredAt": "2026-12-31T07:44:21.715Z",
+  "generatedAt": "2026-12-31T07:44:21.715Z",
+  "id": "a4b80db2-f0c6-43cb-9776-ad9f8a440242",
+  "modifiedAt": "2026-12-31T07:44:21.715Z",
+  "planId": "0a10dfb6-b920-4e6a-a7fe-ecee4f79ca13",
+  "revisionCount": 0,
+  "schema": "seoagent.blog/v1",
+  "serializer": "blogfs@1.0.0",
+  "source": "manual",
+  "textHash": "sha256:3777738060714982df2777ca989e57685df241541f3087315144e4a05b930866"
+}
