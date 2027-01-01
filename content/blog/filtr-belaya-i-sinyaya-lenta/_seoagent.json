@@ -1,0 +1,17 @@
+{
+  "assets": [
+    "public/seoagent-blog/filtr-belaya-i-sinyaya-lenta/6643faa14e49e73a.webp"
+  ],
+  "contentHash": "sha256:896dbb2dc1be31c8cf70a63f486e811d3a09839d55e2d06331d7fa2721ba1fe7",
+  "deliveredRef": "filtr-belaya-i-sinyaya-lenta",
+  "firstDeliveredAt": "2027-01-01T14:39:44.006Z",
+  "generatedAt": "2027-01-01T14:39:44.006Z",
+  "id": "4916d732-a865-4bfc-86d5-890cfaa124b1",
+  "modifiedAt": "2027-01-01T14:39:44.006Z",
+  "planId": "2a9e18c4-d8c1-4210-aa7c-84e10caa3a32",
+  "revisionCount": 0,
+  "schema": "seoagent.blog/v1",
+  "serializer": "blogfs@1.0.0",
+  "source": "manual",
+  "textHash": "sha256:93564178ffbe68030764f5ee4e7958617351034624a13ec769c12ab4e4e91c4d"
+}

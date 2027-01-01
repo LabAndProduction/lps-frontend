@@ -1,0 +1,39 @@
+{
+  "author": "lab-production-solutions",
+  "bodyFormat": "html",
+  "category": "probopodgotovka",
+  "coverImage": "/seoagent-blog/filtr-belaya-i-sinyaya-lenta/6643faa14e49e73a.webp",
+  "defaultLocale": "ru",
+  "features": [
+    "local-assets"
+  ],
+  "focusKeyword": "фильтры белая и синяя лента",
+  "focusKeywords": [
+    "фильтры белая и синяя лента",
+    "фильтр белая лента и синяя лента разница",
+    "фильтры белая лента и синяя лента чем отличается",
+    "фильтры синяя лента и белая лента отличие",
+    "фильтр белая лента и синяя лента различия",
+    "обеззоленные фильтры",
+    "размер пор фильтра синяя лента"
+  ],
+  "locales": {
+    "en": {
+      "body": "body.en.html",
+      "excerpt": "White and blue ribbon filters: pore size, speed, and a precipitate table. Why the same color means different things from different manufacturers, and when to subtract the filter's ash.",
+      "metaTitle": "White and Blue Ribbon Filters: Differences and Comparison Table",
+      "title": "White and Blue Ribbon Filters: How They Differ and Which to Choose for Your Precipitate"
+    },
+    "ru": {
+      "body": "body.ru.html",
+      "excerpt": "Фильтры белая и синяя лента: размер пор, скорость и таблица осадков. Почему цвет у разных производителей значит разное и когда вычитать золу фильтра.",
+      "metaTitle": "Фильтры белая и синяя лента - Чем отличаются, таблица",
+      "title": "Фильтры белая и синяя лента - Чем отличаются и какой взять для осадка"
+    }
+  },
+  "modifiedAt": "2027-01-01T14:39:44.006Z",
+  "publishedAt": "2027-01-01T14:39:44.006Z",
+  "schema": "seoagent.blog/v1",
+  "slug": "filtr-belaya-i-sinyaya-lenta",
+  "status": "published"
+}
