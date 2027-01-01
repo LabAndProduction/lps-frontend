@@ -1,0 +1,39 @@
+{
+  "author": "lab-production-solutions",
+  "bodyFormat": "html",
+  "category": "laboratornaya-posuda",
+  "coverImage": "/seoagent-blog/eksikator/aaf005f2cb283f65.webp",
+  "defaultLocale": "ru",
+  "features": [
+    "local-assets"
+  ],
+  "focusKeyword": "эксикатор",
+  "focusKeywords": [
+    "эксикатор",
+    "эксикатор лабораторный",
+    "эксикатор это",
+    "эксикаторы",
+    "вакуумный эксикатор",
+    "осушитель для эксикатора",
+    "силикагель для эксикатора"
+  ],
+  "locales": {
+    "en": {
+      "body": "body.en.html",
+      "excerpt": "Desiccator: what it's used for in the lab, which desiccant to choose, when to change the silica gel, what to grease the lid with, and how long a crucible needs to cool before weighing.",
+      "metaTitle": "Desiccator: What It's For, What to Fill It With, How to Open It",
+      "title": "Desiccator: What It's For, What to Fill It With, and How to Open It Properly"
+    },
+    "ru": {
+      "body": "body.ru.html",
+      "excerpt": "Эксикатор: для чего нужен в лаборатории, какой осушитель выбрать, когда менять силикагель, чем смазать крышку и сколько остывает тигель до взвешивания.",
+      "metaTitle": "Эксикатор - Для чего нужен, чем заполнить, как открывать",
+      "title": "Эксикатор - Для чего нужен, чем заполнить и как правильно открывать"
+    }
+  },
+  "modifiedAt": "2027-01-01T14:39:27.599Z",
+  "publishedAt": "2027-01-01T14:39:27.599Z",
+  "schema": "seoagent.blog/v1",
+  "slug": "eksikator",
+  "status": "published"
+}

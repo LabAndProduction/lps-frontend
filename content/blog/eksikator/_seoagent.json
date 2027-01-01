@@ -1,0 +1,17 @@
+{
+  "assets": [
+    "public/seoagent-blog/eksikator/aaf005f2cb283f65.webp"
+  ],
+  "contentHash": "sha256:297473c21cbd6ee80ca3c3457d0d6ffd9110df5384ee4ad42f62fd979a98d33c",
+  "deliveredRef": "eksikator",
+  "firstDeliveredAt": "2027-01-01T14:39:27.599Z",
+  "generatedAt": "2027-01-01T14:39:27.599Z",
+  "id": "07de9394-9fba-4d97-8c05-c6e8b09a7422",
+  "modifiedAt": "2027-01-01T14:39:27.599Z",
+  "planId": "75474f03-c806-4b18-a84e-d6742221522a",
+  "revisionCount": 0,
+  "schema": "seoagent.blog/v1",
+  "serializer": "blogfs@1.0.0",
+  "source": "manual",
+  "textHash": "sha256:efc9e45d3e330cfe69b065ae2f68c901cc0ed3531f43e7dab16b07bfc043cc0c"
+}
